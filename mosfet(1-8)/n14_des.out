@@ -1,0 +1,1486 @@
+****************************************************************************
+***                           Sentaurus Device                           ***
+***                          Version V-2023.12                           ***
+***                      (2.8515123, x86_64, Linux)                      ***
+***                                                                      ***
+***                       Copyright (C) 1994-2023                        ***
+***                            Synopsys, Inc.                            ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+Compiled Mon Oct 30 07:24:06 PDT 2023 on sce-tcad-build01 (x86_64, Linux)
+
+	Running on machine with the following configuration:
+	Host Name: cdsl02.cdsl.iitbbs.ac.in
+	Operating System: Linux rel. 5.14.0-503.11.1.el9_5.x86_64 ver. #1 SMP PREEMPT_DYNAMIC Mon Sep 30 11:54:45 EDT 2024
+	Machine Type: x86_64
+	Process ID: 984165
+	Number of processors: 28
+	Domain Name: cdsl.iitbbs.ac.in
+	Date: Mon Sep  7 17:22:41 2026  (IST)
+
+Parsing "/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib/Molefraction.txt"
+Inputfile = pp14_des.cmd
+Mon Sep  7 17:22:42 2026: checked out 1 sdevice license(s)
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_sRL.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_vsource2.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_vsource.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_SRL1.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_isource.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_pGC.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_isource2.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/bs_psource.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/ferroelectric.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/satinductor.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/MOS_harness.ccf
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/MOS_harness.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/satinductor.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/ferroelectric.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/bs_psource.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_isource2.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_pGC.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_isource.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_SRL1.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_vsource.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_vsource2.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_sRL.so.linux64
+Mon Sep  7 17:22:42 2026: checked out 1 sdevice-parallel license(s)
+Mon Sep  7 17:22:42 2026: checked out 1 sparallel license(s)
+
+Input source: pp14_des.cmd
+
+===============================
+
+Output file: n14_des.log
+
+
+GlobalParameter {
+}
+no ACExtract file
+
+PMIPath file: /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice-35.2.8515123 /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice
+
+CMIPath file: /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm
+
+SPICEPath file: /cad/synopsys/sentaurus/V-2023.12/tcad/current/lib/sdevice-35.2.8515123/spice
+
+no DevicePath file
+
+no CIRCUITSAVENAME file
+
+no CIRCUITLOADNAME file
+
+Numerical parameters:
+  Absolute error : 
+    Poisson : 1.0000e-03
+    eqPoisson : 1.0000e-03
+    Electron : 1.0000e-05
+    Hole : 1.0000e-05
+    Photon-Rate-Equation : 1.0000e-07
+    Photon-Phase-Equation : 1.0000e-05
+    Rate-Stabilize-Equation : 1.0000e-07
+    QW-Scattering-Equations : 1.0000e-05
+    QW-eScattering-Equation : 1.0000e-05
+    QW-hScattering-Equation : 1.0000e-05
+    Optical Problem : 1.0000e-03
+    Wavelength : 1.0000e-03
+    Bandstructure : 1.0000e-03
+    EmissionTable : 1.0000e-03
+    DephasingRates : 1.0000e-03
+    Photon Recycling : 1.0000e-03
+    Electron-Temperature : 1.0000e-04
+    Hole-Temperature : 1.0000e-04
+    Lattice-Hole-Electron-Temperature : 1.0000e-03
+    Circuit : 1.0000e-03
+    TCircuit : 1.0000e-03
+    Contact : 1.0000e-03
+    TContact : 1.0000e-03
+    Continuation : 1.0000e-03
+    eLaplace : 1.0000e-03
+    hLaplace : 1.0000e-03
+    tLaplace : 1.0000e-03
+    electron quasi-fermi-potential : 1.0000e-03
+    hole quasi-fermi-potential : 1.0000e-03
+    MonteCarlo : 1.0000e-03
+    MCPoissonPDE : 1.0000e-03
+    eQuantumPotential : 1.0000e-03
+    hQuantumPotential : 1.0000e-03
+    quasi-fermi-potential : 1.0000e-03
+    ConductiveInsulator : 1.0000e-03
+    ContactAndConductiveInsulator : 1.0000e-03
+    SingletExciton : 1.0000e-05
+    FEPolarization : 1.0000e-05
+    FEPolarizationX : 1.0000e-05
+    FEPolarizationY : 1.0000e-05
+    FEPolarizationZ : 1.0000e-05
+    FEPolDivFree : 1.0000e-03
+    eHopping : 1.0000e-03
+    hHopping : 1.0000e-03
+    HydrogenAtom : 1.0000e-03
+    HydrogenMolecule : 1.0000e-03
+    HydrogenIon : 1.0000e-03
+    HydrogenSpeciesA : 1.0000e-03
+    HydrogenSpeciesB : 1.0000e-03
+    HydrogenSpeciesC : 1.0000e-03
+    HydrogenSiliconBondOccupation : 1.0000e-03
+    TrapPDE : 1.0000e-03
+    eSHEDistribution : 1.0000e-03
+    hSHEDistribution : 1.0000e-03
+    Landau-Lifshitz-Gilbert[theta] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[phi] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[x] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[y] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[z] : 1.0000e-03
+    Mechanics : 1.0000e-03
+    ExternalTransportSolver : 1.0000e-03
+    ReactionDiffusionPDE : 1.0000e-03
+    eDensity_Valley1 : 1.0000e-05
+    eDensity_Valley2 : 1.0000e-05
+    eDensity_Valley3 : 1.0000e-05
+    eDensity_Valley4 : 1.0000e-05
+    hDensity_Valley1 : 1.0000e-05
+    hDensity_Valley2 : 1.0000e-05
+    hDensity_Valley3 : 1.0000e-05
+    hDensity_Valley4 : 1.0000e-05
+    eMVTransitionRate : 1.0000e-05
+    hMVTransitionRate : 1.0000e-05
+  RelErrControl (Reference error): 
+    Poisson : 0.025852
+    eqPoisson : 1
+    Electron : 1.0000e+08
+    Hole : 1.0000e+08
+    Photon-Rate-Equation : 1.0000e-07
+    Photon-Phase-Equation : 1
+    Rate-Stabilize-Equation : 1.0000e-07
+    QW-Scattering-Equations : 1.0000e+10
+    QW-eScattering-Equation : 1.0000e+10
+    QW-hScattering-Equation : 1.0000e+10
+    Optical Problem : 1
+    Wavelength : 1
+    Bandstructure : 1
+    EmissionTable : 1
+    DephasingRates : 1
+    Photon Recycling : 1
+    Electron-Temperature : 3.0000e+02
+    Hole-Temperature : 3.0000e+02
+    Lattice-Hole-Electron-Temperature : 3.0000e+02
+    Circuit : 1
+    TCircuit : 1
+    Contact : 0.025852
+    TContact : 1
+    Continuation : 1
+    eLaplace : 1
+    hLaplace : 1
+    tLaplace : 1
+    electron quasi-fermi-potential : 0.025852
+    hole quasi-fermi-potential : 0.025852
+    MonteCarlo : 1
+    MCPoissonPDE : 1
+    eQuantumPotential : 0.025852
+    hQuantumPotential : 0.025852
+    quasi-fermi-potential : 0.025852
+    ConductiveInsulator : 1
+    ContactAndConductiveInsulator : 1
+    SingletExciton : 1.0000e+10
+    FEPolarization : 0.025852
+    FEPolarizationX : 0.025852
+    FEPolarizationY : 0.025852
+    FEPolarizationZ : 0.025852
+    FEPolDivFree : 1
+    eHopping : 0.025852
+    hHopping : 0.025852
+    HydrogenAtom : 1.0000e+10
+    HydrogenMolecule : 1.0000e+10
+    HydrogenIon : 1.0000e+10
+    HydrogenSpeciesA : 1.0000e+10
+    HydrogenSpeciesB : 1.0000e+10
+    HydrogenSpeciesC : 1.0000e+10
+    HydrogenSiliconBondOccupation : 1
+    TrapPDE : 1.0000e-05
+    eSHEDistribution : 0.025852
+    hSHEDistribution : 0.025852
+    Landau-Lifshitz-Gilbert[theta] : 1
+    Landau-Lifshitz-Gilbert[phi] : 1
+    Landau-Lifshitz-Gilbert[x] : 1
+    Landau-Lifshitz-Gilbert[y] : 1
+    Landau-Lifshitz-Gilbert[z] : 1
+    Mechanics : 1
+    ExternalTransportSolver : 1
+    ReactionDiffusionPDE : 1
+    eDensity_Valley1 : 1.0000e+10
+    eDensity_Valley2 : 1.0000e+10
+    eDensity_Valley3 : 1.0000e+10
+    eDensity_Valley4 : 1.0000e+10
+    hDensity_Valley1 : 1.0000e+10
+    hDensity_Valley2 : 1.0000e+10
+    hDensity_Valley3 : 1.0000e+10
+    hDensity_Valley4 : 1.0000e+10
+    eMVTransitionRate : 1.0000e+10
+    hMVTransitionRate : 1.0000e+10
+  Relative error : 6 digits
+  Without checked transient error
+  Max. #iterations : 25
+  LineSearchDamping=1
+  #undamped iterations : 12
+  No incomplete Newton
+  transient method : TR-BDF
+  Linear solver : Super
+  Linear solver for AC analysis : blocked decomposition
+  Linear solver for SHEDistribution Model : Super
+  do not use extrapolation in transient/quasistationary computations
+  use complex supernodal in ac-analysis (if possible)
+  do not use smoothed PDE's in transient/quasistationary computations
+  use automatic coupling of contact/circuit stuff
+  Spice temperature: 3.0015e+02
+  Spice nominal temperature of parameter measurements: 3.0015e+02
+  Spice minimum conductance gmin: 1.0000e-12
+  Terminate simulation immediately if a solve command fails.
+  Use 64 bit (double) normal precision floating point arithmetic.
+  Mininum |rhs| : 1.0000e-05
+  Maximum |rhs| (transient): 1.0000e+15
+  Maximum |rhs| (non-transient): 1.0000e+100
+  Maximum |rhs| factor : 1.0000e+10
+  Maximum |rhs| factor1 : 1.0000e+100
+  Lattice Temperature Range : (50,5.0000e+03)
+  Carrier Temperature Range : (10,8.0000e+04)
+  SHESORError : 0.0000e+00
+  Simplified first order SHE of BTE will be solved
+  SHERefinementCutoff : 20
+  No user dependencies.
+  Number of assembly threads: 4 (command line max_threads)
+  Number of solver threads: 4 (command line max_threads)
+  Thread stacksize: 1000000 bytes (default)
+  Go serial if not enough parallel licenses are available.
+  Model: Math  Switched on
+
+Default device parameters:
+  Electrodes:
+    "source" : 0.0000e+00 V (Ohmic), area factor : 1
+    "drain" : 0.0000e+00 V (Ohmic), area factor : 1
+    "gate" : 0.0000e+00 V (Ohmic), area factor : 1
+  RayTrace Boundaries:
+  Files:
+    no Boundary file
+    Grid file: n1_msh.tdr
+    no Doping file
+    no MobilityDoping file
+    MIMCurrent file: pp14_des_mimcur_des.plt
+    no MIMDefects file
+    no InitialDefects file
+    no CyclicNorm file
+    no MIMBand file
+    MIMSensitivity file: pp14_des_mimsa_des.tdr
+    no Load file
+    no Save file
+    Plot file: n14_des.tdr
+    no DevFieldsName file
+    AutoNewtonPlot file: n14_des_%ld_des.tdr
+    no Path file
+    no Lifetime file
+    no Temperature file
+    Current file: n14_des.plt
+    no PMIUserFields file
+    no Extraction file
+    no ModelParameters file
+    ParameterPath directories: 
+    no Piezo file
+    no mcDOS file
+    no ModeGain file
+    no Optical emission table for stimulated emission file
+    no Optical emission table for spontaneous emission file
+    no Optical emission table for photon phase change coefficient file
+    no EmissionTable file
+    no DephasingRates file
+    no OpticalFarField file
+    no OpticalIntensityPattern file
+    no SaveOpticalIntensityPattern file
+    no IlluminationSpectrum file
+    no SpectralPlot file
+    no OpticalSolverInput file
+    no OpticalGenerationInput file
+    no OpticalGenerationOutuput file
+    no OptGenTransientScaling file
+    no MonteCarloInput file
+    no MonteCarloOutput file
+    no ACPlot file
+-----------------------------------------------
+  Numerical parameters:
+    With avalanche derivatives
+    Using New Plot Names
+    Using old wavelength search algorithm
+    Do not reinitialize quasi Fermi potentials in quasi-stationary simulations
+    Ignore ionization integral constraints
+    Without diagonal preconditioning
+    With Scharfetter-Gummel Discretization
+    Relative error : 6 digits
+    Delta for numerical tunnelling derivatives : 1.0000e-03
+    CdensityMin: 1.0000e-20
+    Do not compute breakdown paths, ionization integrals, and Off-state Breakdown Analysis (OBA)
+    QuasiFermiPotential is used for Contact Equation
+    With usage of best vertex in element (maximum element-vertex volume angle) for impact ionization models
+-----------------------------------------------
+-----------------------------------------------
+  Physical models:
+    Without incomplete ionization
+    Use Si parameters
+    TATNonlocalPathNC = 0.0000e+00
+    With SRH-Recombination
+      Without field dependent lifetimes
+      With doping dependent lifetimes
+      With temperature dependent lifetimes (power law)
+    Without CDL-Recombination
+    With optical generation computation 
+    Without Band-to-Band-Tunneling
+    With Auger-Recombination (without Generation)
+    Without Radiative Recombination
+    Without Surface-Recombination
+    Without Trap-Assisted-Auger-Recombination
+    PMI recombination models: none
+    Without thermal resistance interfaces
+    Without distributed resistance interfaces for electrons
+    Without distributed resistance interfaces for holes
+    Without Piezo
+    Without Anisotropic Material Properties
+
+    With Avalanche-Generation: 
+    For electrons:
+      driving force is Parallel (to current) Electric Field,
+      model according to van Overstraeten / de Man
+    For holes:
+      driving force is Parallel (to current) Electric Field,
+      model according to van Overstraeten / de Man
+
+    Without Alpha Particle
+    Without Heavy Ion
+    Without polarization
+    Volume charge density: 0.0000e+00 cm^-3
+    Device Temperature = 3.0000e+02 K
+    Electron Quasi Fermi Potential: 0.0000e+00 V
+    Hole Quasi Fermi Potential: 0.0000e+00 V
+    Without MagneticField
+    With SingletExciton Barrier Type
+    Fermi Statistic 
+    Intrinsic density models:
+      default bandgap model
+      Bandgap narrowing model: OldSlotboom with bandgap narrowing (Fermi)
+    default affinity model
+    default effective mass model
+    Electron mobility:
+      Doping dependence:
+        Default
+      no Carrier-Carrier scattering
+      no bulk trap Coulomb scattering 
+      E_normal dependence:
+        Lombardi
+      Without ThinLayer mobility model
+      High-field mobility: Caughey-Thomas saturation model, using gradient quasi-Fermi potential
+      Einstein relation for diffusivity-mobility ratio
+      no band tail high-field mobility
+    Hole mobility:
+      Doping dependence:
+        Default
+      no Carrier-Carrier scattering
+      no bulk trap Coulomb scattering 
+      E_normal dependence:
+        Lombardi
+      Without ThinLayer mobility model
+      High-field mobility: Caughey-Thomas saturation model, using gradient quasi-Fermi potential
+      Einstein relation for diffusivity-mobility ratio
+      no band tail high-field mobility
+    Energy relaxation time model: according to formula in parameter file
+    Schottky resistance model: default bult-in model
+    Lattice thermal conductivity model: according to formula in parameter file
+    Metal Resistivity model: according to formula in parameter file
+    Thermo Electric Power model: extraploted Si data
+    Metal Thermo Electric Power model: MetalThermoElectricPower model not defined
+    Lattice heat capacity model: temperature dependent
+    no piezoelectric polarization model
+    Without default parameters from file (use built-in default parameters)
+-----------------------------------------------
+  Process information for extraction purposes:
+    none
+  Plot variables:
+    eDensity
+    hDensity
+    eCurrentDensity/Vector
+    hCurrentDensity/Vector
+    ElectricField/Vector
+    ElectrostaticPotential
+    SpaceCharge
+    DopingConcentration
+    DonorConcentration
+    AcceptorConcentration
+    eMobility
+    eVelocity
+    ConductionBandEnergy
+    ValenceBandEnergy
+    eAvalancheGeneration
+    ! WARNING eAvalancheGeneration is an alias for eImpactIonization. The latter name will appear in .plt and .tdr files. 
+    hAvalancheGeneration
+    ! WARNING hAvalancheGeneration is an alias for hImpactIonization. The latter name will appear in .plt and .tdr files. 
+    AvalancheGeneration
+    ! WARNING AvalancheGeneration is an alias for ImpactIonization. The latter name will appear in .plt and .tdr files. 
+
+------------------------------------------------
+  NoisePlot variables:
+    none
+  Plot groups:
+    none
+
+------------------------------------------------
+  CurrentPlot variables:
+    none
+Devices:
+Systems:
+Solve :
+ Poisson
+Coupled ( Digits : 6, Max. #iterations : 100, 
+    Solver : Super,
+    #undamped iterations : 12 
+    )
+    { Poisson Electron Hole } 
+Quasistationary ( Digits : 6, Max. #iterations : 25, 
+      Initial step in t : 1.0000e-03, 
+      Minimum step in t : 1.0000e-08, Maximum step in t : 0.05, 
+      Increment : 1.3, Decrement : 2, 
+      Goal values :
+        Contact drain : 10V
+    )
+  {
+    Coupled ( Digits : 6, Max. #iterations : 25, 
+        Solver : Super,
+        #undamped iterations : 12 
+        )
+        { Poisson Electron Hole } 
+  }
+
+===============================
+
+Reading grid 'n1_msh.tdr' ... 
+  coordinate system: UCS, 3d_sprocess (x is device down direction)
+  use coordinate system as is (no transformation)
+  TDR format
+  Number of grid points is 7192.
+done.
+
+Adding interfaces and contacts .... done.
+
+Computing edges ...
+  Number of edges: 21378
+done.
+Computing boxes ...
+
+  CVPL_AverageBoxMethod = TRUE 
+   
+  Boxmethod Parallel Computing: nbThreads = 4 
+
+  Computing Delaunay coefficients ...   done.
+  Delaunay coefficients time: (wallclock = 0.0000e+00 s, tcpu = 0.0000e+00 s)
+
+  Parallel Computing Voronoi faces, coefficients, and measures ... 
+  CVPL_Algorithm = TRUE 
+
+    Computing Obtuse Elements ... 
+     Obtuse Elements time:  tcpu = 0.0000e+00 s
+      New Parameters time: (wallclock = 0.0000e+00 s, tcpu = 0.0000e+00 s)
+      Control Volumes For Avalanche time: (wallclock = 0.0000e+00 s, tcpu = 0.0000e+00 s)
+
+Info for all regions (NumberOfRegions = 9):
+        ElementWithMinVolume(   783) Vertex0( 4337)(-4.873047e-03, 1.450000e-01) Volume = 2.975464e-08 um3 (2.23e-07 from TotalVolume)
+          ElementWithMinEdge(     2) Vertex0(  654)(-4.873047e-03, 1.054688e-01) Length = 1.269531e-04 um
+              MaxFlatElement( 14027) Vertex0( 7179)(-5.500000e-02, 7.401900e-02)  Angle = 4.156592e+01 degrees
+         ElementWithMinAngle( 14024) Vertex0( 7178)(-6.121300e-02, 7.878700e-02)  Angle = 2.105093e+00 degrees
+   ElementWithMaxQualityEdge( 14024) Vertex0( 7178)(-6.121300e-02, 7.878700e-02)    R/L = 1.361191e+01 
+ ElementWithMaxQualityHeight( 14024) Vertex0( 7178)(-6.121300e-02, 7.878700e-02)    R/H = 1.715824e+01 
+
+Info for semiconductor regions (NumberOfRegions = 2):
+        ElementWithMinVolume(  8563) Vertex0( 4388)(-0.000000e+00, 1.445312e-01) Volume = 3.204346e-08 um3 (2.40e-07 from TotalVolume)
+          ElementWithMinEdge(  3801) Vertex0(  317)( 1.367187e-04, 9.375000e-02) Length = 1.367187e-04 um
+              MaxFlatElement(  9689) Vertex0( 5162)( 7.929687e-03, 1.562500e-01)  Angle = 6.031686e+01 degrees
+         ElementWithMinAngle(  8651) Vertex0( 4610)(-0.000000e+00, 1.582031e-01)  Angle = 4.004173e+00 degrees
+   ElementWithMaxQualityEdge(  8651) Vertex0( 4610)(-0.000000e+00, 1.582031e-01)    R/L = 7.160336e+00 
+ ElementWithMaxQualityHeight(  8651) Vertex0( 4610)(-0.000000e+00, 1.582031e-01)    R/H = 7.177857e+00 
+
+   NumberOfEdges              =  21378 
+   NumberOfGeometricalEdges   =  21331 
+   NumberOfDoubleEdges        =      0 
+   MaxNumberOfEdgesPerVertex  =      8; vertex(110) = (-4.328125e-02,  7.421875e-02) [um]
+   MaxNumberOfElementsPerEdge =      2; edge(0) = (653, 657) 
+                                        vertex(653) = (-4.873047e-03,  1.050000e-01) [um]
+                                        vertex(657) = (-4.316406e-03,  1.054688e-01) [um]
+
+                        NumberOfVertices =   7239 
+                        NumberOfElements =  14140 
+                       NumberOfTriangles =  14140  (100.00 %)
+                      NumberOfRectangles =      0  ( 0.00 %)
+                  NumberOfObtuseElements =     26  ( 0.18 %)
+             NumberOfNonDelaunayElements =      0  ( 0.00 %)
+
+  VertexWithMaxMeasure( 7121)( 4.287500e-01, 6.250000e-02)
+  MaxVertMeasure(1.113281e-03)/VertVolume(5.566406e-04) = 2.00e+00
+
+
+/-------- Region non-Delaunay elements --------------------------------------------------------------------------
+ Region               Volume      BoxMethodVolume  DeltaVolume  Elements  non-Delaunay      non-DelaunayVolume 
+  name                 [um2]          [um2]           [%]                   Elements              [um2]   [%]   
+ ----------------------------------------------------------------------------------------------------------------
+ R.GateOx          2.0000000e-04  2.0000000e-04     1.9e-12       840       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.STI.Left        4.5000000e-03  4.5000000e-03     1.9e-13       321       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Spacer.Right    2.2488175e-03  2.2488175e-03     4.2e-12       824       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Silicide.Right  6.0000000e-04  6.0000000e-04     2.0e-13        96       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Poly            2.6000000e-03  2.6000000e-03     2.4e-12      1334       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.STI.Right       4.5000000e-03  4.5000000e-03     3.2e-13       319       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Substrate       1.1600000e-01  1.1600000e-01     1.1e-11      9490       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Spacer.Left     2.2488175e-03  2.2488175e-03     4.5e-12       820       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Silicide.Left   6.0000000e-04  6.0000000e-04     2.0e-14        96       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ ................................................................................................................
+ Total             1.3349763e-01  1.3349763e-01     1.2e-11     14140       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+\----------------------------------------------------------------------------------------------------------------
+    done.
+  done.
+  (times: wallclock = 0.0000e+00 s, tcpu = 0.01 s)
+done.
+Reading doping 'n1_msh.tdr' (TDR format) ...
+done.
+done.
+
+
+=======
+Region: "R.GateOx"
+  (material is "Oxide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Poly"
+  (material is "PolySi")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.STI.Left"
+  (material is "Oxide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.STI.Right"
+  (material is "Oxide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Silicide.Left"
+  (material is "Silicide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Silicide.Right"
+  (material is "Silicide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Spacer.Left"
+  (material is "Nitride")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Spacer.Right"
+  (material is "Nitride")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Substrate"
+  (material is "Silicon")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.GateOx/R.Poly"
+  (material interface is "Oxide/PolySi")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.GateOx/R.Spacer.Left"
+  (material interface is "Oxide/Nitride")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.GateOx/R.Spacer.Right"
+  (material interface is "Oxide/Nitride")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.GateOx/R.Substrate"
+  (material interface is "Oxide/Silicon")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Poly/R.Spacer.Left"
+  (material interface is "PolySi/Nitride")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Spacer.Right/R.Poly"
+  (material interface is "Nitride/PolySi")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.STI.Left/R.Substrate"
+  (material interface is "Oxide/Silicon")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.STI.Right/R.Substrate"
+  (material interface is "Oxide/Silicon")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Spacer.Left/R.Silicide.Left"
+  (material interface is "Nitride/Silicide")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Substrate/R.Silicide.Left"
+  (material interface is "Silicon/Silicide")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Spacer.Right/R.Silicide.Right"
+  (material interface is "Nitride/Silicide")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Silicide.Right/R.Substrate"
+  (material interface is "Silicide/Silicon")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Substrate/R.Spacer.Left"
+  (material interface is "Silicon/Nitride")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Spacer.Right/R.Substrate"
+  (material interface is "Nitride/Silicon")
+================
+  Constants are not modified and equal to default ones
+
+==========
+Electrode: "drain"
+==========
+  Constants are not modified and equal to default ones
+
+==========
+Electrode: "gate"
+==========
+  Constants are not modified and equal to default ones
+
+==========
+Electrode: "source"
+==========
+  Constants are not modified and equal to default ones
+
+
+Acceptor and donor concentrations (AcceptorConcentration, DonorConcentration):
+    computed based on the following species from the doping file:
+        ArsenicActiveConcentration (donor)
+        BoronActiveConcentration (acceptor)
+Net doping concentration (DopingConcentration):
+    obtained from doping file
+Total doping concentration (TotalConcentration):
+    recomputed from acceptor and donor concentrations
+
+
+
+With Constant Reference Potential:
+  Parameters of Reference Semiconductor:
+    The Electron Affinity: 4.07274
+    The Band Gap: 1.10821
+    The Electron DOS: 2.8583e+19
+    The Hole DOS: 3.1046e+19
+  The Constant Reference Potential: 4.62578
+
+===============================
+Starting solve of next problem:
+ Poisson
+===============================
+
+Computing poisson-equation 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.17e+02                                                      0.01
+    1      1.51e+01   1.00e+00   9.50e+00   1.81e+06    0         1      0.02
+    2      2.11e+00   1.00e+00   6.15e+00   1.82e+06    0         1      0.03
+    3      2.08e+00   1.00e+00   4.24e+00   1.53e+06    0         1      0.03
+    4      2.26e-01   1.00e+00   5.07e-01   1.22e+05    0         1      0.04
+    5      3.87e-03   1.00e+00   1.48e-02   4.47e+03    0         1      0.05
+    6      1.09e-06   1.00e+00   1.52e-04   4.01e+01    0         1      0.06
+Finished, because...
+|RHS| less than 1.0000E-05.
+
+Accumulated times:
+Assembly time:        0.04 s
+Solve time:      0.02 s
+Total time:      0.06 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -1.322E-18         0.000E+00       -1.322E-18
+ gate         0.000E+00       1.847E-23        -1.847E-23        0.000E+00
+ source       0.000E+00       2.545E-18         0.000E+00        2.545E-18
+
+
+===============================
+Starting solve of next problem:
+Coupled ( Digits : 6, Max. #iterations : 100, 
+    Solver : Super,
+    #undamped iterations : 12 
+    )
+    { Poisson Electron Hole } 
+===============================
+
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      7.14e-05                                                      0.04
+    1      3.26e-04   1.00e+00   8.87e-05   6.36e-01    0         1      0.21
+Finished, because...
+Error smaller than 1 ( 6.3627E-01 ).
+
+Accumulated times:
+Assembly time:        0.15 s
+Solve time:      0.06 s
+Total time:      0.21 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       3.994E-18         0.000E+00        3.994E-18
+ gate         0.000E+00       1.169E-22        -1.169E-22        0.000E+00
+ source       0.000E+00      -3.501E-17         0.000E+00       -3.501E-17
+
+
+===============================
+Starting solve of next problem:
+Quasistationary ( Digits : 6, Max. #iterations : 25, 
+      Initial step in t : 1.0000e-03, 
+      Minimum step in t : 1.0000e-08, Maximum step in t : 0.05, 
+      Increment : 1.3, Decrement : 2, 
+      Goal values :
+        Contact drain : 10V
+    )
+  {
+    Coupled ( Digits : 6, Max. #iterations : 25, 
+        Solver : Super,
+        #undamped iterations : 12 
+        )
+        { Poisson Electron Hole } 
+  }
+===============================
+
+Computing step from t=0.0000e+00 to t=1.0000e-03 (Stepsize: 1.0000e-03) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      2.55e+12                                                      0.06
+    1      2.69e+09   1.00e+00   8.43e+03   8.45e+11    0         1      0.18
+    2      1.64e+19   9.31e-02   7.05e+11   6.04e+15    0         1      0.43
+    3      7.69e+25   9.31e-01   3.29e+10   9.35e+23    0         1      0.55
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.39 s
+Solve time:      0.16 s
+Total time:      0.55 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=5.0000e-04 (Stepsize: 5.0000e-04) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.28e+12                                                      0.06
+    1      3.14e+09   1.00e+00   4.56e+03   4.57e+11    0         1      0.20
+    2      6.58e+16   4.09e-03   2.51e+12   3.45e+16    0         1      0.50
+    3      3.02e+22   4.09e-02   5.36e+09   1.48e+23    0         1      0.63
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.47 s
+Solve time:      0.15 s
+Total time:      0.63 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=2.5000e-04 (Stepsize: 2.5000e-04) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.38e+11                                                      0.06
+    1      2.56e+09   1.00e+00   2.28e+03   2.29e+11    0         1      0.18
+    2      3.22e+17   3.79e-03   3.40e+12   8.10e+16    0         1      0.49
+    3      1.32e+27   3.79e-02   3.07e+10   8.87e+24    0         1      0.62
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.47 s
+Solve time:      0.15 s
+Total time:      0.62 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=1.2500e-04 (Stepsize: 1.2500e-04) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      3.19e+11                                                      0.05
+    1      8.51e+08   1.00e+00   1.14e+03   1.14e+11    0         1      0.18
+    2      7.03e+17   3.54e-03   4.44e+12   1.72e+17    0         1      0.48
+    3      2.92e+25   3.54e-02   1.09e+10   3.07e+24    0         1      0.61
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.45 s
+Solve time:      0.15 s
+Total time:      0.61 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=6.2500e-05 (Stepsize: 6.2500e-05) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.60e+11                                                      0.05
+    1      6.61e+08   1.00e+00   5.70e+02   5.72e+10    0         1      0.18
+    2      5.23e+17   3.39e-03   5.11e+12   2.79e+17    0         1      0.49
+    3      8.59e+20   3.39e-02   8.68e+09   1.16e+23    0         1      0.62
+    4      2.82e+20   3.39e-01   8.55e+09   4.36e+18    0         1      0.74
+    5      5.16e+19   9.75e-01   7.35e+09   1.27e+17    0         1      0.87
+    6      4.96e+20   1.00e+00   6.84e+09   2.88e+12    0         1      0.99
+    7      2.39e+21   1.00e+00   5.21e+08   1.02e+13    0         1      1.11
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.74 s
+Solve time:      0.36 s
+Total time:      1.11 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=3.1250e-05 (Stepsize: 3.1250e-05) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      7.98e+10                                                      0.05
+    1      3.07e+08   1.00e+00   2.85e+02   2.86e+10    0         1      0.18
+    2      4.53e+17   3.40e-03   4.58e+12   2.69e+17    0         1      0.49
+    3      4.47e+17   3.40e-02   7.79e+09   7.01e+20    0         1      0.61
+    4      2.03e+18   4.71e-01   7.67e+09   1.25e+20    0         1      0.74
+    5      3.52e+19   1.00e+00   5.90e+09   4.22e+17    0         1      0.87
+    6      8.18e+18   1.00e+00   4.15e+09   2.04e+12    0         1      0.99
+    7      1.20e+21   1.00e+00   1.51e+09   1.13e+12    0         1      1.12
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.73 s
+Solve time:      0.36 s
+Total time:      1.12 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=1.5625e-05 (Stepsize: 1.5625e-05) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      3.99e+10                                                      0.06
+    1      3.52e+08   1.00e+00   1.43e+02   1.43e+10    0         1      0.18
+    2      5.05e+17   8.64e-02   1.08e+12   3.83e+16    0         1      0.42
+    3      1.95e+19   8.64e-01   4.66e+10   4.84e+18    0         1      0.55
+    4      5.77e+18   1.00e+00   2.66e+10   2.00e+17    0         1      0.67
+    5      2.26e+19   1.00e+00   1.56e+10   8.17e+15    0         1      0.80
+    6      3.50e+22   1.00e+00   1.34e+10   1.27e+14    0         1      0.93
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.60 s
+Solve time:      0.31 s
+Total time:      0.93 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=7.8125e-06 (Stepsize: 7.8125e-06) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      2.00e+10                                                      0.06
+    1      2.11e+08   1.00e+00   7.13e+01   7.14e+09    0         1      0.18
+    2      5.01e+17   1.00e+00   6.20e+10   5.05e+12    0         1      0.30
+    3      3.78e+17   1.00e+00   3.10e+10   1.44e+16    0         1      0.43
+    4      3.35e+17   1.00e+00   1.57e+10   6.58e+16    0         1      0.56
+    5      2.08e+20   1.00e+00   1.04e+10   7.84e+12    0         1      0.68
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.40 s
+Solve time:      0.28 s
+Total time:      0.68 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=3.9063e-06 (Stepsize: 3.9063e-06) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      9.98e+09                                                      0.06
+    1      1.16e+08   1.00e+00   3.58e+01   3.57e+09    0         1      0.19
+    2      3.69e+17   1.00e+00   1.06e+10   9.53e+10    0         1      0.31
+    3      2.61e+17   1.00e+00   5.31e+09   1.11e+15    0         1      0.44
+    4      2.19e+17   1.00e+00   3.13e+09   1.41e+18    0         1      0.56
+    5      1.08e+21   1.00e+00   7.35e+09   4.54e+13    0         1      0.68
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.42 s
+Solve time:      0.26 s
+Total time:      0.68 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=1.9531e-06 (Stepsize: 1.9531e-06) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      4.99e+09                                                      0.05
+    1      8.00e+07   1.00e+00   1.81e+01   1.79e+09    0         1      0.17
+    2      1.52e+17   1.00e+00   5.47e+08   2.01e+10    0         1      0.30
+    3      1.77e+18   1.00e+00   2.82e+08   1.48e+18    0         1      0.42
+    4      5.14e+17   1.00e+00   1.80e+08   8.65e+17    0         1      0.55
+    5      2.33e+19   1.00e+00   1.06e+08   1.14e+15    0         1      0.68
+    6      2.56e+19   1.00e+00   1.41e+07   1.31e+16    0         1      0.80
+    7      7.51e+18   1.00e+00   7.28e+06   4.88e+10    0         1      0.93
+    8      2.19e+18   1.00e+00   2.64e+06   4.51e+10    0         1      1.06
+    9      6.42e+17   1.00e+00   7.78e+05   2.29e+12    0         1      1.19
+   10      1.89e+17   1.00e+00   2.78e+05   2.26e+14    0         1      1.32
+   11      5.59e+16   1.00e+00   1.04e+05   5.21e+15    0         1      1.45
+   12      1.71e+16   1.00e+00   6.86e+04   1.45e+16    0         1      1.58
+   13      1.96e+16   1.00e+00   3.96e+04   2.43e+16    0         1      1.71
+   14      2.09e+15   1.00e+00   1.62e+04   4.17e+16    0         1      1.84
+   15      4.87e+14   1.00e+00   3.22e+03   9.30e+09    0         1      1.97
+   16      1.78e+14   1.00e+00   2.77e+02   3.52e+06    0         1      2.09
+   17      1.12e+15   1.00e+00   2.07e+02   9.40e+07    0         1      2.22
+   18      2.28e+15   1.00e+00   9.74e+02   8.45e+08    0         1      2.35
+   19      6.93e+14   1.00e+00   7.58e+02   1.53e+08    0         1      2.48
+   20      2.23e+14   1.00e+00   1.13e+02   5.72e+06    0         1      2.61
+   21      5.58e+13   1.00e+00   3.73e+02   2.22e+07    0         1      2.73
+   22      9.21e+13   1.00e+00   1.98e+03   3.98e+07    0         1      2.87
+   23      2.01e+14   1.00e+00   1.32e+03   7.35e+08    0         1      2.99
+   24      3.82e+13   1.00e+00   3.05e+02   2.67e+05    0         1      3.12
+   25      1.40e+14   1.00e+00   3.03e+02   1.02e+07    0         1      3.25
+Finished, because...
+#iterations larger than 25.
+
+Accumulated times:
+Assembly time:        1.96 s
+Solve time:      1.26 s
+Total time:      3.25 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=9.7656e-07 (Stepsize: 9.7656e-07) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      2.49e+09                                                      0.05
+    1      5.36e+07   1.00e+00   9.38e+00   8.93e+08    0         1      0.17
+    2      1.10e+16   1.00e+00   1.91e+07   3.61e+08    0         1      0.30
+    3      3.72e+25   5.25e-01   1.12e+07   9.65e+17    0         1      0.48
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.31 s
+Solve time:      0.16 s
+Total time:      0.48 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=4.8828e-07 (Stepsize: 4.8828e-07) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.25e+09                                                      0.05
+    1      2.21e+07   1.00e+00   5.30e+00   4.46e+08    0         1      0.18
+    2      1.87e+14   1.00e+00   3.35e+05   8.20e+05    0         1      0.30
+    3      8.60e+19   1.00e+00   1.09e+06   2.10e+20    0         1      0.43
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.26 s
+Solve time:      0.15 s
+Total time:      0.43 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=2.4414e-07 (Stepsize: 2.4414e-07) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.23e+08                                                      0.06
+    1      7.31e+06   1.00e+00   3.57e+00   2.23e+08    0         1      0.18
+    2      1.54e+11   1.00e+00   1.14e+03   6.76e+05    0         1      0.31
+    3      1.23e+18   1.00e+00   2.82e+04   3.30e+19    0         1      0.44
+    4      1.05e+21   1.00e+00   1.63e+05   6.36e+19    0         1      0.56
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.35 s
+Solve time:      0.21 s
+Total time:      0.56 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=1.2207e-07 (Stepsize: 1.2207e-07) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      3.12e+08                                                      0.06
+    1      1.95e+06   1.00e+00   2.91e+00   1.11e+08    0         1      0.19
+    2      2.34e+07   1.00e+00   4.40e+00   5.05e+05    0         1      0.31
+    3      4.78e+07   1.00e+00   8.51e+00   5.74e+13    0         1      0.44
+    4      1.11e+07   1.00e+00   5.71e+00   1.04e+10    0         1      0.56
+    5      2.36e+06   1.00e+00   2.95e+00   1.60e+10    0         1      0.69
+    6      4.81e+05   1.00e+00   2.67e+00   4.62e+08    0         1      0.81
+    7      5.00e+06   1.00e+00   2.47e+00   1.44e+07    0         1      0.94
+    8      9.19e+05   1.00e+00   2.43e+00   1.90e+07    0         1      1.06
+    9      8.03e+07   1.00e+00   9.38e+00   5.22e+05    0         1      1.19
+   10      4.42e+07   1.00e+00   1.06e+01   1.93e+12    0         1      1.32
+   11      9.46e+06   1.00e+00   5.83e+00   1.23e+09    0         1      1.44
+   12      2.07e+06   1.00e+00   1.59e+00   3.11e+08    0         1      1.56
+   13      2.01e+05   1.00e+00   2.11e+00   1.43e+08    0         1      1.69
+   14      7.88e+04   1.00e+00   2.14e+00   6.46e+07    0         1      1.81
+   15      9.84e+04   1.00e+00   2.19e+00   4.87e+07    0         1      1.93
+   16      1.11e+05   1.00e+00   2.20e+00   2.54e+07    0         1      2.06
+   17      1.18e+05   1.00e+00   2.23e+00   6.00e+06    0         1      2.18
+   18      1.21e+05   1.00e+00   2.91e+00   1.49e+06    0         1      2.30
+   19      1.31e+05   1.00e+00   7.01e-01   1.34e+06    0         1      2.42
+   20      4.75e+06   1.00e+00   2.95e+00   5.06e+05    0         1      2.55
+   21      6.61e+06   1.00e+00   3.12e+00   9.86e+11    0         1      2.67
+   22      1.31e+06   1.00e+00   4.49e+00   4.26e+09    0         1      2.80
+   23      7.93e+04   1.00e+00   2.56e+00   5.54e+07    0         1      2.93
+   24      3.73e+03   1.00e+00   2.91e+00   1.13e+07    0         1      3.05
+   25      1.09e+07   1.00e+00   3.09e+00   1.81e+06    0         1      3.17
+Finished, because...
+#iterations larger than 25.
+
+Accumulated times:
+Assembly time:        1.79 s
+Solve time:      1.30 s
+Total time:      3.17 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=6.1035e-08 (Stepsize: 6.1035e-08) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.56e+08                                                      0.07
+    1      4.95e+05   1.00e+00   2.63e+00   6.37e+07    0         1      0.19
+    2      1.56e+05   1.00e+00   1.50e+00   3.05e+05    0         1      0.32
+    3      7.32e+06   1.00e+00   3.58e+00   2.80e+08    0         1      0.44
+    4      4.02e+11   1.00e+00   1.68e+03   2.67e+06    0         1      0.56
+    5      1.41e+19   1.00e+00   5.76e+04   6.51e+19    0         1      0.69
+Finished, because...
+|RHS| increased by more than factor 1.0000E+10.
+
+Accumulated times:
+Assembly time:        0.42 s
+Solve time:      0.26 s
+Total time:      0.69 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=3.0518e-08 (Stepsize: 3.0518e-08) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      7.79e+07                                                      0.05
+    1      1.24e+05   1.00e+00   2.39e+00   2.43e+07    0         1      0.18
+    2      1.23e+04   1.00e+00   1.38e+00   2.29e+05    0         1      0.30
+    3      1.34e+06   1.00e+00   1.52e+00   4.56e+05    0         1      0.43
+    4      3.07e+05   1.00e+00   8.23e-01   2.01e+05    0         1      0.55
+    5      4.68e+05   1.00e+00   1.62e+00   4.00e+05    0         1      0.67
+    6      8.19e+05   1.00e+00   2.56e+00   4.95e+05    0         1      0.79
+    7      1.79e+05   1.00e+00   8.16e-01   3.06e+05    0         1      0.92
+    8      1.61e+05   1.00e+00   2.51e+00   5.52e+07    0         1      1.05
+    9      4.57e+03   1.00e+00   1.39e+00   3.75e+05    0         1      1.17
+   10      6.49e+04   1.00e+00   2.32e+00   3.48e+07    0         1      1.30
+   11      9.11e+04   1.00e+00   1.02e+00   9.88e+05    0         1      1.42
+   12      9.36e+04   1.00e+00   8.40e-01   2.37e+05    0         1      1.55
+   13      8.34e+06   1.00e+00   3.34e+00   4.91e+05    0         1      1.67
+   14      1.01e+07   1.00e+00   4.28e+00   1.89e+12    0         1      1.81
+   15      3.63e+06   1.00e+00   4.06e+00   5.40e+10    0         1      1.93
+   16      6.74e+05   1.00e+00   2.91e+00   4.49e+08    0         1      2.05
+   17      5.96e+04   1.00e+00   3.25e+00   2.06e+07    0         1      2.18
+   18      1.02e+04   1.00e+00   1.94e+00   5.21e+06    0         1      2.30
+   19      5.36e+06   1.00e+00   2.15e+00   7.78e+05    0         1      2.43
+   20      1.19e+06   1.00e+00   2.20e+00   5.52e+06    0         1      2.55
+   21      5.00e+08   1.00e+00   3.70e+01   5.97e+05    0         1      2.68
+   22      2.46e+08   1.00e+00   2.82e+01   3.52e+15    0         1      2.81
+   23      7.72e+08   1.00e+00   1.27e+01   1.14e+15    0         1      2.93
+   24      2.81e+09   1.00e+00   2.82e+01   1.44e+15    0         1      3.06
+   25      2.81e+09   7.63e-07   3.30e+03   1.00e+00    6         1      3.54
+Finished, because...
+Convergence problems.
+
+Accumulated times:
+Assembly time:        2.20 s
+Solve time:      1.34 s
+Total time:      3.54 s
+
+Newton didn't converge, trying again with smaller step...
+
+Computing step from t=0.0000e+00 to t=1.5259e-08 (Stepsize: 1.5259e-08) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      3.90e+07                                                      0.05
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	4.231898e-01	6863	(1.704688e-01, 2.031250e-01)	3.478777e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	5.902329e-06	6383	(-7.656250e-03, 2.400000e-01)	5.902364e-06 
+ electron:	9.695380e-01	3266	(1.971875e-01, 1.000000e-02)	5.399428e+08 
+ hole:		3.826405e+01	2104	(1.015625e-02, 1.250000e-01)	4.152429e+07 
+    1      3.10e+04   1.00e+00   2.05e+00   2.60e+06    0         1      0.17
+writing n14_des_min_des.tdr (TDR format) ... done.
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	1.370743e+00	3398	(1.793750e-01, 7.812500e-02)	7.918543e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	3.643619e-13	7168	(-0.000000e+00, 2.400000e-01)	5.902364e-06 
+ electron:	6.445984e-01	3263	(1.927344e-01, 1.000000e-02)	2.782600e+09 
+ hole:		9.634329e-01	2104	(1.015625e-02, 1.250000e-01)	3.770264e+09 
+    2      2.76e+05   1.00e+00   2.11e+00   3.20e+05    0         1      0.32
+writing n14_des_min_des.tdr (TDR format) ... done.
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	3.199446e+00	7048	(2.150000e-01, 2.343750e-01)	3.725759e-04 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	6.482813e-12	7168	(-0.000000e+00, 2.400000e-01)	5.902357e-06 
+ electron:	8.551970e-01	3325	(2.060938e-01, 1.000000e-02)	5.069839e+09 
+ hole:		9.844596e-01	2103	(9.599609e-03, 1.250000e-01)	2.454848e+11 
+    3      8.26e+05   1.00e+00   2.14e+00   4.48e+05    0         1      0.46
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	1.326288e-01	3346	(2.150000e-01, -0.000000e+00)	-1.980163e-03 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	1.969040e-10	7173	(-0.000000e+00, 7.000000e-02)	-1.989133e-10 
+ electron:	9.514299e-01	7062	(2.506250e-01, 1.000000e-02)	5.315018e+09 
+ hole:		9.945806e-01	4664	(4.033203e-03, 1.259766e-01)	1.120228e+13 
+    4      1.36e+05   1.00e+00   2.48e+00   4.41e+05    0         1      0.58
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	1.333036e+00	3487	(1.927344e-01, 6.640625e-02)	-9.696219e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	2.097042e-10	7173	(-0.000000e+00, 7.000000e-02)	1.079090e-11 
+ electron:	1.130142e+03	5980	(1.526562e-01, 1.718750e-01)	2.041046e+09 
+ hole:		2.345712e+02	4668	(5.146484e-03, 1.259766e-01)	1.826561e+11 
+    5      1.83e+05   1.00e+00   2.59e+00   6.76e+07    0         1      0.71
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	1.120213e+00	3251	(1.838281e-01, 1.000000e-02)	-6.101898e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	1.614605e-12	7173	(-0.000000e+00, 7.000000e-02)	1.240550e-11 
+ electron:	9.925209e-01	5980	(1.526562e-01, 1.718750e-01)	2.861714e+11 
+ hole:		1.387395e+02	2104	(1.015625e-02, 1.250000e-01)	4.567114e+09 
+    6      1.61e+05   1.00e+00   2.19e+00   1.74e+07    0         1      0.84
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	7.230251e-01	3241	(1.749219e-01, 5.859375e-02)	-1.051002e-04 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	1.032501e-11	7173	(-0.000000e+00, 7.000000e-02)	2.080487e-12 
+ electron:	9.450436e+00	3325	(2.060938e-01, 1.000000e-02)	1.066937e+08 
+ hole:		1.309064e+00	3148	(1.660156e-01, 1.171875e-02)	3.527217e+09 
+    7      8.27e+04   1.00e+00   7.67e-01   9.04e+05    0         1      0.96
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	2.154664e-01	6912	(1.749219e-01, 2.226562e-01)	-1.640772e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	1.620395e-12	7173	(-0.000000e+00, 7.000000e-02)	4.600919e-13 
+ electron:	6.280555e-01	3325	(2.060938e-01, 1.000000e-02)	4.557110e+08 
+ hole:		2.230986e-01	3112	(1.526562e-01, 1.562500e-02)	6.849489e+08 
+    8      7.74e+03   1.00e+00   2.96e-01   7.90e+04    0         1      1.09
+writing n14_des_min_des.tdr (TDR format) ... done.
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	2.287829e-03	6912	(1.749219e-01, 2.226562e-01)	4.283521e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	2.256234e-13	7173	(-0.000000e+00, 7.000000e-02)	2.344685e-13 
+ electron:	2.325838e-02	3345	(2.150000e-01, 1.000000e-02)	1.816180e+08 
+ hole:		1.580349e-02	3542	(1.971875e-01, 1.250000e-01)	2.990972e+11 
+    9      5.60e+00   1.00e+00   2.08e-02   3.58e+03    0         1      1.23
+writing n14_des_min_des.tdr (TDR format) ... done.
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	1.784792e+00	6962	(1.882813e-01, 1.914063e-01)	7.117847e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	5.961395e-14	7173	(-0.000000e+00, 7.000000e-02)	2.940825e-13 
+ electron:	6.382622e-01	3266	(1.971875e-01, 1.000000e-02)	3.383877e+09 
+ hole:		8.204413e-01	2104	(1.015625e-02, 1.250000e-01)	2.358550e+10 
+   10      3.98e+05   1.00e+00   1.06e+00   3.38e+05    0         1      1.37
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	1.889807e+00	3346	(2.150000e-01, -0.000000e+00)	-2.685830e-03 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	2.123329e-11	7173	(-0.000000e+00, 7.000000e-02)	-2.093921e-11 
+ electron:	8.592666e-01	3345	(2.150000e-01, 1.000000e-02)	4.723416e+09 
+ hole:		9.806831e-01	2088	(7.929687e-03, 1.250000e-01)	1.027824e+12 
+   11      3.32e+05   1.00e+00   2.09e+00   4.17e+05    0         1      1.50
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	2.535584e-01	3548	(2.060938e-01, 7.812500e-02)	3.962403e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	2.102436e-11	7159	(-0.000000e+00, 1.800000e-01)	5.902333e-06 
+ electron:	7.225082e-01	7062	(2.506250e-01, 1.000000e-02)	1.783069e+09 
+ hole:		9.297487e-01	4649	(2.363281e-03, 1.259766e-01)	1.621220e+12 
+   12      2.59e+04   1.00e+00   1.26e+00   3.41e+05    0         1      1.63
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	9.511909e-01	3266	(1.971875e-01, 1.000000e-02)	3.109239e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	3.859698e-11	7173	(-0.000000e+00, 7.000000e-02)	-1.666939e-13 
+ electron:	8.383656e+01	3266	(1.971875e-01, 1.000000e-02)	4.751948e+08 
+ hole:		1.844804e+02	2087	(7.373047e-03, 1.250000e-01)	1.323030e+11 
+   13      8.88e+04   1.00e+00   2.45e+00   4.57e+07    0         1      1.76
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	9.434456e-01	3480	(1.838281e-01, 7.031250e-02)	1.466730e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	3.054636e-12	7173	(-0.000000e+00, 7.000000e-02)	2.887942e-12 
+ electron:	8.504948e-01	3540	(1.927344e-01, 1.250000e-01)	3.444124e+09 
+ hole:		6.316291e+01	4669	(5.703125e-03, 1.259766e-01)	1.223699e+09 
+   14      1.11e+05   1.00e+00   1.23e+00   7.33e+06    0         1      1.88
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	7.639077e-01	6915	(1.793750e-01, 2.265625e-01)	-3.962707e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	6.760890e-12	7173	(-0.000000e+00, 7.000000e-02)	-3.872948e-12 
+ electron:	2.118312e+00	3345	(2.150000e-01, 1.000000e-02)	1.869296e+08 
+ hole:		1.507752e+00	3092	(1.348437e-01, 1.250000e-01)	4.523458e+08 
+   15      8.32e+04   1.00e+00   1.39e+00   3.36e+05    0         1      2.01
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	1.875006e+00	7086	(3.218750e-01, 1.250000e-01)	2.496889e-01 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	1.253940e-11	7173	(-0.000000e+00, 7.000000e-02)	8.666454e-12 
+ electron:	9.330140e-01	3325	(2.060938e-01, 1.000000e-02)	9.223405e+09 
+ hole:		9.941140e-01	2123	(1.126953e-02, 1.250000e-01)	3.079602e+11 
+   16      1.04e+07   1.00e+00   3.92e+00   4.94e+05    0         1      2.14
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	7.974451e+00	3544	(2.016406e-01, 7.031250e-02)	-1.268625e-04 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	1.451766e-08	7173	(-0.000000e+00, 7.000000e-02)	-1.450899e-08 
+ electron:	5.194068e+06	7074	(2.506250e-01, 1.250000e-01)	1.953148e+06 
+ hole:		1.640026e+07	2095	(8.486328e-03, 1.250000e-01)	2.855790e+09 
+   17      1.49e+07   1.00e+00   5.03e+00   1.97e+12    0         1      2.27
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	2.490955e+00	6869	(1.749219e-01, 2.031250e-01)	-1.173939e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	1.568462e-08	7173	(-0.000000e+00, 7.000000e-02)	1.175628e-09 
+ electron:	8.785401e+05	7086	(3.218750e-01, 1.250000e-01)	5.942359e+02 
+ hole:		2.371373e+06	2104	(1.015625e-02, 1.250000e-01)	3.159847e+07 
+   18      3.38e+06   1.00e+00   2.70e+00   1.40e+11    0         1      2.40
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	3.907460e+00	2802	(1.437500e-01, 6.250000e-02)	-2.792537e-05 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	1.638354e-09	7173	(-0.000000e+00, 7.000000e-02)	-4.627261e-10 
+ electron:	1.105837e+05	7086	(3.218750e-01, 1.250000e-01)	5.942359e+00 
+ hole:		7.350450e+04	3570	(2.150000e-01, 1.250000e-01)	4.340738e+07 
+   19      4.67e+06   1.00e+00   3.28e+00   2.94e+09    0         1      2.53
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	4.903694e+00	6027	(1.704688e-01, 1.835938e-01)	2.588240e-04 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	2.439164e-10	7173	(-0.000000e+00, 7.000000e-02)	-2.188097e-10 
+ electron:	4.392209e+03	6927	(1.571094e-01, 2.400000e-01)	8.018662e+07 
+ hole:		2.386389e+00	3120	(1.571094e-01, 1.171875e-02)	4.473867e+08 
+   20      4.37e+06   1.00e+00   5.07e+00   2.06e+08    0         1      2.65
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	8.260256e+00	7086	(3.218750e-01, 1.250000e-01)	1.391959e-02 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	1.834571e-09	7173	(-0.000000e+00, 7.000000e-02)	1.615761e-09 
+ electron:	1.947778e+02	3310	(1.927344e-01, 5.468750e-02)	1.680358e+08 
+ hole:		1.340115e+00	1773	(7.929687e-03, 1.054688e-01)	9.009345e+07 
+   21      4.22e+06   1.00e+00   2.49e+00   6.49e+06    0         1      2.78
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	3.213904e+00	3336	(2.016406e-01, 4.296875e-02)	5.399165e-06 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	1.132143e-09	7173	(-0.000000e+00, 7.000000e-02)	4.836183e-10 
+ electron:	1.831382e+03	3349	(2.150000e-01, 4.687500e-02)	1.217889e+07 
+ hole:		6.501005e+00	4640	(-0.000000e+00, 1.796875e-01)	4.094313e+06 
+   22      1.11e+06   1.00e+00   2.04e+00   4.59e+07    0         1      2.91
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	2.057017e+00	3180	(1.793750e-01, 3.125000e-02)	1.091743e-06 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	6.515902e-10	7173	(-0.000000e+00, 7.000000e-02)	-1.679719e-10 
+ electron:	2.368863e+03	6778	(1.303906e-01, 2.382813e-01)	1.657932e+10 
+ hole:		1.978211e+02	3570	(2.150000e-01, 1.250000e-01)	2.915478e+11 
+   23      5.92e+05   1.00e+00   2.71e+00   8.53e+07    0         1      3.04
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	1.057172e+00	7086	(3.218750e-01, 1.250000e-01)	4.139910e+00 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	3.571070e-10	7168	(-0.000000e+00, 2.400000e-01)	5.902088e-06 
+ electron:	9.999608e-01	6778	(1.303906e-01, 2.382813e-01)	4.258357e+14 
+ hole:		9.996810e-01	7076	(2.862500e-01, 1.250000e-01)	2.598176e+16 
+   24      2.67e+08   1.00e+00   2.27e+01   5.98e+05    0         1      3.17
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ poisson:	1.639610e+02	7134	(5.000000e-01, 1.250000e-01)	4.387534e-03 
+C-norm_equation  max_error	vertex		coordinate [um]		value 
+ QuasiFermiPo:	2.747259e-07	7158	(-0.000000e+00, 1.000000e-02)	-2.749331e-07 
+ electron:	3.277382e+07	7106	(2.862500e-01, 2.400000e-01)	1.025836e+07 
+ hole:		1.002217e+09	1406	(6.804688e-02, 2.343750e-02)	3.459224e+04 
+   25      1.11e+08   1.00e+00   2.15e+01   7.26e+13    0         1      3.30
+Finished, because...
+#iterations larger than 25.
+
+Accumulated times:
+Assembly time:        1.78 s
+Solve time:      1.40 s
+Total time:      3.30 s
+
+Newton didn't converge, trying again with smaller step...
+
+
+Finished, because...
+Step-size less than MinStep (step-size = 7.6294e-09).
+
+
+Exit due to failure !
+
+Writing plot 'n14_des.tdr' (TDR format) ... done.
+
+Mon Sep  7 17:22:56 2026: checked in 1 sparallel license(s)
+Mon Sep  7 17:22:56 2026: checked in 1 sdevice-parallel license(s)
+Mon Sep  7 17:22:56 2026: checked in 1 sdevice license(s)
+
+******************************************************************************
+Sentaurus Device peak memory usage: 327 megabytes
+Sentaurus Device simulation times:
+  wallclock: 15.73 s
+  total cpu: 23.54 s
+Sentaurus Device simulation finished (Date: Mon Sep  7 17:22:56 2026  (IST)).
+********************************* Good Bye ! *********************************

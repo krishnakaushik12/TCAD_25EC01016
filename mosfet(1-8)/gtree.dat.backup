@@ -1,0 +1,25 @@
+# Copyright (C) 1994-2023 Synopsys Inc.
+# swbtree vcurrent, saved by gsub0
+
+# --- simulation flow
+MOS sde "" {}
+brkdown sdevice "" {}
+Breakdown sdevice "" {}
+EQUI sdevice "" {}
+Id_Vgs sdevice "" {}
+Id_Vd sdevice "" {}
+Id_Vd g "0.3" {0.3 0.6 0.9 1.5} R
+# --- variables
+# --- scenarios and parameter specs
+scenario default g ""
+# --- simulation tree
+0 1 0 {} {default} 0
+1 14 1 {} {default} 0
+2 13 14 {} {default} 0
+3 2 13 {} {default} 0
+4 3 2 {} {default} 0
+5 9 3 {} {default} 0
+6 5 9 {0.3} {default} 0
+6 10 9 {0.6} {default} 0
+6 11 9 {0.9} {default} 0
+6 12 9 {1.5} {default} 0

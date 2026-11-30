@@ -1,0 +1,4 @@
+Model,VGS_max (V),ID at VGS_max (µA/µm)
+Baseline (All models),3.0,1128.9984
+Without Enormal,3.0,1211.6366999999998
+Without HighFieldSaturation,3.0,2868.7014

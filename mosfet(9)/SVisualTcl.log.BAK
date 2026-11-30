@@ -1,0 +1,26 @@
+###########################################
+# Sentaurus Visual V-2023.12.
+# Tcl log file.
+#------------------------------------------
+# Date: Sep 07, 2026. 18:11:01.
+# Version: 35.2.8515123 (2.8515123)
+# Mode: Interactive (GUI).
+# Hostname: cdsl02.cdsl.iitbbs.ac.in.
+# Machine: Linux, x86_64, x86_64.
+# Kernel: 5.14.0-503.11.1.el9_5.x86_64.
+###########################################
+
+load_file /home/cdsllab/ieda_lab_11/mosfet2/BV_n2_des.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> BV_n2_des
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {BV_n2_des} -plot Plot_1
+#-> Curve_1
+export_view /home/cdsllab/ieda_lab_11/images/q9/brkdownplotbulk.png -plots {Plot_1} -format png
+#-> 0
+export_curves {Curve_1} -plot Plot_1 -filename /home/cdsllab/ieda_lab_11/images/q9/data.csv -format csv
+#-> /home/cdsllab/ieda_lab_11/images/q9/data.csv
+exit 0
+ 

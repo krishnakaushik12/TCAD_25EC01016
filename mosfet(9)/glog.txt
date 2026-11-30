@@ -1,0 +1,104 @@
+
+****************************************************************************
+***                       Sentaurus Workbench gsub                       ***
+***                          Version V-2023.12                           ***
+***                      (2.8515123, x86_64, Linux)                      ***
+***                                                                      ***
+***                Copyright (c) 1994-2023 Synopsys, Inc.                ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+gsub is running on host 'cdsl02.cdsl.iitbbs.ac.in' by user 'cdsllab'
+Binary '/cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/bin/../lib/gsub0'
+Command line options '-verbose -swb_pid 934899 -q local:default -e 2 /home/cdsllab/ieda_lab_11/mosfet2'
+Current directory '/home/cdsllab/ieda_lab_11'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/cad/synopsys/sentaurus/V-2023.12
+	STRELEASE=current
+	STROOT_LIB=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib
+	STDB=/home/cdsllab/ieda_lab_11
+	DATEX=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib/datexcodes.txt
+	DISPLAY=:1
+
+Starting swblm daemon...OK
+Project '/home/cdsllab/ieda_lab_11/mosfet2'
+Application mode : traditional
+19:32:53 Sep 07 2026 <mosfet2> submitted to the batch system
+Loading global queue configuration file '/cad/synopsys/sentaurus/V-2023.12/queues/gqueues.dat'...ok
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet2/gtree.dat'
+>>>>> Preprocessing the project to run in normal mode
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet2/gexec.cmd"'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet2/gtree.dat'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet2/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet2/MOSBULK_dvs.cmd
+Reading file /home/cdsllab/ieda_lab_11/mosfet2/BRK_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet2/BRK_des.cmd for node 2
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '2' has dependencies to the node(s) '1'
+Writing 'gexec.cmd'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet2/gexec.cmd"'
+>>>>>>>>>> job '2' status changed from 'done' to 'queued'
+-----------------------------------------------------------------
+queue "local:default" - 2
+-----------------------------------------------------------------
+>>>>>>>>>> Initializing back-end schedulers...
+>>>>>>>> Loaded Schedulers are ... local
+local% initialize 'local' scheduler data
+>>>>> List of Active Schedulers : local
+<<<<<<<<<<
+>>>>>>>>>> job '2' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet2/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet2/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet2/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet2/BRK_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet2/BRK_des.cmd for node 2
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet2/pp2_des.cmd
+The node '2' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet2/n2_des.job
+local% submit job 2 for local execution
+>>>>>>>>>> job '2' status changed from 'ready' to 'pending'
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 2 -swb_pid 934899 -gsub_pid 1020590 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 34579  "/home/cdsllab/ieda_lab_11/mosfet2"
+>>>>>>>>>> job '2' status changed from 'pending' to 'running'
+19:32:54 Sep 07 2026     job 2 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+>>>>>>>>>> job '2' status changed from 'running' to 'done'
+19:33:52 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+
+SCHEDULING REPORT
++++ done     : 2
+
+19:33:54 Sep 07 2026 <mosfet2> done (61 sec)
+>>>>>> Writing to status file 61
+gsub exits with status 0

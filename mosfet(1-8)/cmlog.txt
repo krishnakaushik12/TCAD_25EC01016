@@ -1,0 +1,5 @@
+DATE: 09/26/26-19:39:19.112 cmlog.txt
+
+09/26/26-19:39:19.142|This localhost (server) information:
+	Name:    cdsl02.cdsl.iitbbs.ac.in
+	Address: 10.10.120.22

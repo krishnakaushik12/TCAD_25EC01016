@@ -1,0 +1,4 @@
+Mesh,ID at VGS=3V (µA/µm),Change vs 0.3 nm (%),Change vs No ref (%)
+No interface refinement,1209.7475,8.186122546803613,0.0
+Interface refinement = 1 nm,1128.9984,0.9648370900086207,-6.674872235735144
+Interface refinement = 0.3 nm,1118.2095,0.0,-7.566702969007992

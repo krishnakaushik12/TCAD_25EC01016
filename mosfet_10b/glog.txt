@@ -1,0 +1,444 @@
+
+****************************************************************************
+***                       Sentaurus Workbench gsub                       ***
+***                          Version V-2023.12                           ***
+***                      (2.8515123, x86_64, Linux)                      ***
+***                                                                      ***
+***                Copyright (c) 1994-2023 Synopsys, Inc.                ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+gsub is running on host 'cdsl02.cdsl.iitbbs.ac.in' by user 'cdsllab'
+Binary '/cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/bin/../lib/gsub0'
+Command line options '-verbose -swb_pid 934899 -q local:default -e {1 + 13 + 2 + 3 + 16 + 17 + 21 + 22 + 23 + 25 + 26} /home/cdsllab/ieda_lab_11/mosfet_10b'
+Current directory '/home/cdsllab/ieda_lab_11'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/cad/synopsys/sentaurus/V-2023.12
+	STRELEASE=current
+	STROOT_LIB=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib
+	STDB=/home/cdsllab/ieda_lab_11
+	DATEX=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib/datexcodes.txt
+	DISPLAY=:1
+
+Starting swblm daemon...OK
+Project '/home/cdsllab/ieda_lab_11/mosfet_10b'
+Application mode : traditional
+19:50:51 Sep 07 2026 <mosfet_10b> submitted to the batch system
+Loading global queue configuration file '/cad/synopsys/sentaurus/V-2023.12/queues/gqueues.dat'...ok
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+>>>>> Preprocessing the project to run in normal mode
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/MOS_dvs.cmd
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Breakdown_des.cmd
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/EQUI_des.cmd
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vgs_des.cmd
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/MOS_dvs.cmd for node 1
++++Node successfully preprocessed+++
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/EQUI_des.cmd for node 2
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '2' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vgs_des.cmd for node 3
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '3' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Breakdown_des.cmd for node 13
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '13' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd for node 16
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '16' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd for node 17
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '17' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Breakdown_des.cmd for node 21
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '21' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/EQUI_des.cmd for node 22
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '22' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vgs_des.cmd for node 23
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '23' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd for node 25
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '25' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd for node 26
+'@tdr@' creates dependences with the node(s) '1'
++++Node successfully preprocessed+++
+The node '26' has dependencies to the node(s) '1'
+Writing 'gexec.cmd'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+>>>>>>>>>> job '1' status changed from 'done' to 'queued'
+>>>>>>>>>> job '13' status changed from 'done' to 'queued'
+>>>>>>>>>> job '21' status changed from 'none' to 'queued'
+>>>>>>>>>> job '2' status changed from 'done' to 'queued'
+>>>>>>>>>> job '22' status changed from 'none' to 'queued'
+>>>>>>>>>> job '3' status changed from 'done' to 'queued'
+>>>>>>>>>> job '23' status changed from 'none' to 'queued'
+>>>>>>>>>> job '16' status changed from 'none' to 'queued'
+>>>>>>>>>> job '17' status changed from 'none' to 'queued'
+>>>>>>>>>> job '25' status changed from 'none' to 'queued'
+>>>>>>>>>> job '26' status changed from 'none' to 'queued'
+-----------------------------------------------------------------
+queue "local:default" - 1 13 21 2 22 3 23 16 17 25 26
+-----------------------------------------------------------------
+>>>>>>>>>> Initializing back-end schedulers...
+>>>>>>>> Loaded Schedulers are ... local
+local% initialize 'local' scheduler data
+>>>>> List of Active Schedulers : local
+<<<<<<<<<<
+>>>>>>>>>> job '1' status changed from 'queued' to 'ready'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n1_dvs.job
+local% submit job 1 for local execution
+>>>>>>>>>> job '1' status changed from 'ready' to 'pending'
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19   -job 1 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '1' status changed from 'pending' to 'running'
+19:50:52 Sep 07 2026     job 1 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+>>>>>>>>>> job '1' status changed from 'running' to 'done'
+19:50:56 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+>>>>>>>>>> job '13' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Breakdown_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Breakdown_des.cmd for node 13
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet_10b/pp13_des.cmd
+The node '13' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n13_des.job
+local% submit job 13 for local execution
+>>>>>>>>>> job '13' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '21' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Breakdown_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Breakdown_des.cmd for node 21
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet_10b/pp21_des.cmd
+The node '21' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n21_des.job
+local% submit job 21 for local execution
+>>>>>>>>>> job '21' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '2' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/EQUI_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/EQUI_des.cmd for node 2
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet_10b/pp2_des.cmd
+The node '2' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n2_des.job
+local% submit job 2 for local execution
+>>>>>>>>>> job '2' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '22' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/EQUI_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/EQUI_des.cmd for node 22
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet_10b/pp22_des.cmd
+The node '22' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n22_des.job
+local% submit job 22 for local execution
+>>>>>>>>>> job '22' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '3' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vgs_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vgs_des.cmd for node 3
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet_10b/pp3_des.cmd
+The node '3' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n3_des.job
+local% submit job 3 for local execution
+>>>>>>>>>> job '3' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '23' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vgs_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vgs_des.cmd for node 23
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet_10b/pp23_des.cmd
+The node '23' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n23_des.job
+local% submit job 23 for local execution
+>>>>>>>>>> job '23' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '16' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd for node 16
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet_10b/pp16_des.cmd
+The node '16' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n16_des.job
+local% submit job 16 for local execution
+>>>>>>>>>> job '16' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '17' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd for node 17
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet_10b/pp17_des.cmd
+The node '17' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n17_des.job
+local% submit job 17 for local execution
+>>>>>>>>>> job '17' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '25' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd for node 25
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet_10b/pp25_des.cmd
+The node '25' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n25_des.job
+local% submit job 25 for local execution
+>>>>>>>>>> job '25' status changed from 'ready' to 'pending'
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 13 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '13' status changed from 'pending' to 'running'
+19:51:00 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp13_des.cmd"
+>>>>>>>>>> job '26' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/ieda_lab_11/mosfet_10b/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/ieda_lab_11/mosfet_10b/gexec.cmd"'
+Loading project variables '/home/cdsllab/ieda_lab_11/mosfet_10b/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/ieda_lab_11/mosfet_10b/Id_Vd_des.cmd for node 26
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/ieda_lab_11/mosfet_10b/pp26_des.cmd
+The node '26' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/ieda_lab_11/mosfet_10b/n26_des.job
+local% submit job 26 for local execution
+>>>>>>>>>> job '26' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '13' status changed from 'running' to 'done'
+19:56:35 Sep 07 2026 +++ job 13 <sdevice> done: exit(0)
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 21 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '21' status changed from 'pending' to 'running'
+19:56:36 Sep 07 2026     job 21 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp21_des.cmd"
+>>>>>>>>>> job '21' status changed from 'running' to 'done'
+20:02:09 Sep 07 2026 +++ job 21 <sdevice> done: exit(0)
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 2 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '2' status changed from 'pending' to 'running'
+20:02:10 Sep 07 2026     job 2 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp2_des.cmd"
+>>>>>>>>>> job '2' status changed from 'running' to 'done'
+20:02:15 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 22 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '22' status changed from 'pending' to 'running'
+20:02:16 Sep 07 2026     job 22 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp22_des.cmd"
+>>>>>>>>>> job '22' status changed from 'running' to 'done'
+20:02:21 Sep 07 2026 +++ job 22 <sdevice> done: exit(0)
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 3 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '3' status changed from 'pending' to 'running'
+20:02:22 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp3_des.cmd"
+>>>>>>>>>> job '3' status changed from 'running' to 'done'
+20:02:42 Sep 07 2026 +++ job 3 <sdevice> done: exit(0)
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 23 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '23' status changed from 'pending' to 'running'
+20:02:43 Sep 07 2026     job 23 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp23_des.cmd"
+>>>>>>>>>> job '23' status changed from 'running' to 'done'
+20:03:03 Sep 07 2026 +++ job 23 <sdevice> done: exit(0)
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 16 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '16' status changed from 'pending' to 'running'
+20:03:04 Sep 07 2026     job 16 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp16_des.cmd"
+>>>>>>>>>> job '16' status changed from 'running' to 'done'
+20:03:17 Sep 07 2026 +++ job 16 <sdevice> done: exit(0)
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 17 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '17' status changed from 'pending' to 'running'
+20:03:18 Sep 07 2026     job 17 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp17_des.cmd"
+>>>>>>>>>> job '17' status changed from 'running' to 'done'
+20:03:38 Sep 07 2026 +++ job 17 <sdevice> done: exit(0)
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 25 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '25' status changed from 'pending' to 'running'
+20:03:39 Sep 07 2026     job 25 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp25_des.cmd"
+>>>>>>>>>> job '25' status changed from 'running' to 'done'
+20:03:52 Sep 07 2026 +++ job 25 <sdevice> done: exit(0)
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 26 -swb_pid 934899 -gsub_pid 1025643 -gsub_host cdsl02.cdsl.iitbbs.ac.in -gsub_port 43725  "/home/cdsllab/ieda_lab_11/mosfet_10b"
+>>>>>>>>>> job '26' status changed from 'pending' to 'running'
+20:03:53 Sep 07 2026     job 26 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp26_des.cmd"
+>>>>>>>>>> job '26' status changed from 'running' to 'done'
+20:04:12 Sep 07 2026 +++ job 26 <sdevice> done: exit(0)
+
+SCHEDULING REPORT
++++ done     : 1 13 21 2 22 3 23 16 17 25 26
+
+20:04:15 Sep 07 2026 <mosfet_10b> done (804 sec)
+>>>>>> Writing to status file 804
+gsub exits with status 0

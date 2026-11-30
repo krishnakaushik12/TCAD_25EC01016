@@ -1,0 +1,181 @@
+13:31:34 Sep 07 2026 <mosfet> submitted to the batch system
+13:31:35 Sep 07 2026     job 1 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+13:31:39 Sep 07 2026 --- job 1 <sde> exited abnormally: exit()
+13:31:41 Sep 07 2026 <mosfet> failed
+13:44:25 Sep 07 2026 <mosfet> submitted to the batch system
+13:44:26 Sep 07 2026     job 1 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+13:44:29 Sep 07 2026 --- job 1 <sde> exited abnormally: exit()
+13:44:31 Sep 07 2026 <mosfet> failed
+13:45:46 Sep 07 2026 <mosfet> submitted to the batch system
+13:45:47 Sep 07 2026     job 1 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+13:45:50 Sep 07 2026 --- job 1 <sde> exited abnormally: exit()
+13:45:52 Sep 07 2026 <mosfet> failed
+13:47:47 Sep 07 2026 <mosfet> submitted to the batch system
+13:47:47 Sep 07 2026     job 1 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+13:48:24 Sep 07 2026 --- job 1 <sde> exited abnormally: exit()
+13:48:26 Sep 07 2026 <mosfet> failed
+13:51:13 Sep 07 2026 <mosfet> submitted to the batch system
+13:51:14 Sep 07 2026     job 1 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+13:51:19 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+13:51:21 Sep 07 2026 <mosfet> done (8 sec)
+14:14:11 Sep 07 2026 <mosfet> submitted to the batch system
+14:14:12 Sep 07 2026     job 2 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+14:14:19 Sep 07 2026 --- job 2 <sdevice> exited abnormally: exit()
+14:14:21 Sep 07 2026 <mosfet> failed
+14:16:49 Sep 07 2026 <mosfet> submitted to the batch system
+14:16:50 Sep 07 2026     job 2 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+14:16:54 Sep 07 2026 --- job 2 <sdevice> exited abnormally: exit()
+14:16:56 Sep 07 2026 <mosfet> failed
+14:18:10 Sep 07 2026 <mosfet> submitted to the batch system
+14:18:11 Sep 07 2026     job 2 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+14:18:15 Sep 07 2026 --- job 2 <sdevice> exited abnormally: exit()
+14:18:17 Sep 07 2026 <mosfet> failed
+14:19:57 Sep 07 2026 <mosfet> submitted to the batch system
+14:19:58 Sep 07 2026     job 2 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+14:20:02 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+14:20:05 Sep 07 2026 <mosfet> done (8 sec)
+14:26:40 Sep 07 2026 <mosfet> submitted to the batch system
+14:26:41 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+14:26:49 Sep 07 2026 --- job 3 <sdevice> exited abnormally: exit()
+14:26:51 Sep 07 2026 <mosfet> failed
+14:32:36 Sep 07 2026 <mosfet> submitted to the batch system
+14:32:37 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+14:32:45 Sep 07 2026 --- job 3 <sdevice> exited abnormally: exit()
+14:32:47 Sep 07 2026 <mosfet> failed
+14:34:13 Sep 07 2026 <mosfet> submitted to the batch system
+14:34:14 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+14:34:22 Sep 07 2026 --- job 3 <sdevice> exited abnormally: exit()
+14:34:24 Sep 07 2026 <mosfet> failed
+14:37:44 Sep 07 2026 <mosfet> submitted to the batch system
+14:37:45 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+14:38:02 Sep 07 2026 +++ job 3 <sdevice> done: exit(0)
+14:38:04 Sep 07 2026 <mosfet> done (20 sec)
+14:39:51 Sep 07 2026 <mosfet> submitted to the batch system
+14:39:51 Sep 07 2026     job 1 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+14:39:55 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+14:39:57 Sep 07 2026 <mosfet> done (6 sec)
+14:40:07 Sep 07 2026 <mosfet> submitted to the batch system
+14:40:08 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+14:40:24 Sep 07 2026 +++ job 3 <sdevice> done: exit(0)
+14:40:27 Sep 07 2026 <mosfet> done (20 sec)
+14:53:19 Sep 07 2026 <mosfet> submitted to the batch system
+14:53:19 Sep 07 2026     job 1 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+14:53:24 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+14:53:27 Sep 07 2026 <mosfet> done (8 sec)
+14:53:35 Sep 07 2026 <mosfet> submitted to the batch system
+14:53:36 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+14:53:57 Sep 07 2026 +++ job 3 <sdevice> done: exit(0)
+14:54:00 Sep 07 2026 <mosfet> done (25 sec)
+14:59:36 Sep 07 2026 <mosfet> submitted to the batch system
+14:59:37 Sep 07 2026     job 1 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+14:59:42 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+14:59:44 Sep 07 2026 <mosfet> done (8 sec)
+14:59:53 Sep 07 2026 <mosfet> submitted to the batch system
+14:59:54 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+15:01:24 Sep 07 2026 +++ job 3 <sdevice> done: exit(0)
+15:01:27 Sep 07 2026 <mosfet> done (94 sec)
+15:04:55 Sep 07 2026 <mosfet> submitted to the batch system
+15:04:56 Sep 07 2026     job 1 <sde> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+15:05:00 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+15:05:01 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+15:05:23 Sep 07 2026 +++ job 3 <sdevice> done: exit(0)
+15:05:25 Sep 07 2026 <mosfet> done (30 sec)
+15:15:13 Sep 07 2026 <mosfet> submitted to the batch system
+15:15:14 Sep 07 2026     job 2 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+15:15:19 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+15:15:21 Sep 07 2026 <mosfet> done (8 sec)
+15:17:18 Sep 07 2026 <mosfet> submitted to the batch system
+15:17:19 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+15:17:36 Sep 07 2026 +++ job 3 <sdevice> done: exit(0)
+15:17:38 Sep 07 2026 <mosfet> done (20 sec)
+15:21:09 Sep 07 2026 <mosfet> submitted to the batch system
+15:21:10 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+15:21:30 Sep 07 2026 +++ job 3 <sdevice> done: exit(0)
+15:21:32 Sep 07 2026 <mosfet> done (23 sec)
+15:30:26 Sep 07 2026 <mosfet> submitted to the batch system
+15:30:26 Sep 07 2026 <mosfet> failed: nok
+15:31:32 Sep 07 2026 <mosfet> submitted to the batch system
+15:31:33 Sep 07 2026     job 5 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp5_des.cmd"
+15:31:36 Sep 07 2026 --- job 5 <sdevice> exited abnormally: exit()
+15:31:38 Sep 07 2026 <mosfet> failed
+15:35:05 Sep 07 2026 <mosfet> submitted to the batch system
+15:35:06 Sep 07 2026     job 5 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp5_des.cmd"
+15:35:25 Sep 07 2026 +++ job 5 <sdevice> done: exit(0)
+15:35:27 Sep 07 2026 <mosfet> done (22 sec)
+15:35:45 Sep 07 2026 <mosfet> submitted to the batch system
+15:35:46 Sep 07 2026     job 10 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp10_des.cmd"
+15:36:08 Sep 07 2026 +++ job 10 <sdevice> done: exit(0)
+15:36:09 Sep 07 2026     job 11 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice pp11_des.cmd"
+15:36:30 Sep 07 2026 +++ job 11 <sdevice> done: exit(0)
+15:36:31 Sep 07 2026     job 12 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp12_des.cmd"
+15:36:52 Sep 07 2026 +++ job 12 <sdevice> done: exit(0)
+15:36:54 Sep 07 2026 <mosfet> done (69 sec)
+16:11:59 Sep 07 2026 <mosfet> submitted to the batch system
+16:12:00 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+16:12:17 Sep 07 2026 +++ job 3 <sdevice> done: exit(0)
+16:12:19 Sep 07 2026 <mosfet> done (20 sec)
+16:14:00 Sep 07 2026 <mosfet> submitted to the batch system
+16:14:01 Sep 07 2026     job 3 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+16:14:21 Sep 07 2026 +++ job 3 <sdevice> done: exit(0)
+16:14:24 Sep 07 2026 <mosfet> done (24 sec)
+16:19:15 Sep 07 2026 <mosfet> submitted to the batch system
+16:19:15 Sep 07 2026 <mosfet> failed: nok
+16:41:23 Sep 07 2026 <mosfet> submitted to the batch system
+16:41:24 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+16:41:26 Sep 07 2026 --- job 13 <sdevice> exited abnormally: exit()
+16:41:28 Sep 07 2026 <mosfet> failed
+16:43:27 Sep 07 2026 <mosfet> submitted to the batch system
+16:43:28 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+16:44:01 Sep 07 2026 --- job 13 <sdevice> exited abnormally: exit()
+16:44:03 Sep 07 2026 <mosfet> failed
+16:46:03 Sep 07 2026 <mosfet> submitted to the batch system
+16:46:04 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+16:46:17 Sep 07 2026 +++ job 13 <sdevice> done: exit(0)
+16:46:20 Sep 07 2026 <mosfet> done (17 sec)
+16:56:23 Sep 07 2026 <mosfet> submitted to the batch system
+16:56:24 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+16:56:26 Sep 07 2026 --- job 13 <sdevice> exited abnormally: exit()
+16:56:28 Sep 07 2026 <mosfet> failed
+16:57:46 Sep 07 2026 <mosfet> submitted to the batch system
+16:57:47 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+16:57:49 Sep 07 2026 --- job 13 <sdevice> exited abnormally: exit()
+16:57:51 Sep 07 2026 <mosfet> failed
+16:59:21 Sep 07 2026 <mosfet> submitted to the batch system
+16:59:22 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+16:59:24 Sep 07 2026 --- job 13 <sdevice> exited abnormally: exit()
+16:59:26 Sep 07 2026 <mosfet> failed
+17:02:53 Sep 07 2026 <mosfet> submitted to the batch system
+17:02:54 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+17:08:29 Sep 07 2026 +++ job 13 <sdevice> done: exit(0)
+17:08:33 Sep 07 2026 <mosfet> done (340 sec)
+17:18:49 Sep 07 2026 <mosfet> submitted to the batch system
+17:18:50 Sep 07 2026     job 14 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp14_des.cmd"
+17:19:08 Sep 07 2026 --- job 14 <sdevice> exited abnormally: exit()
+17:19:10 Sep 07 2026 <mosfet> failed
+17:22:38 Sep 07 2026 <mosfet> submitted to the batch system
+17:22:39 Sep 07 2026     job 14 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp14_des.cmd"
+17:22:57 Sep 07 2026 --- job 14 <sdevice> exited abnormally: exit()
+17:22:59 Sep 07 2026 <mosfet> failed
+17:32:39 Sep 07 2026 <mosfet> submitted to the batch system
+17:32:40 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+17:35:48 Sep 07 2026 +++ job 13 <sdevice> done: exit(0)
+17:35:50 Sep 07 2026 <mosfet> done (191 sec)
+17:45:11 Sep 07 2026 <mosfet> submitted to the batch system
+17:45:12 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+17:50:50 Sep 07 2026 +++ job 13 <sdevice> done: exit(0)
+17:50:53 Sep 07 2026 <mosfet> done (342 sec)
+17:53:12 Sep 07 2026 <mosfet> submitted to the batch system
+17:53:13 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+17:56:26 Sep 07 2026 +++ job 13 <sdevice> done: exit(0)
+17:56:28 Sep 07 2026 <mosfet> done (196 sec)
+19:23:10 Sep 07 2026 <mosfet> submitted to the batch system
+19:23:11 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+19:29:33 Sep 07 2026 +++ job 13 <sdevice> done: exit(0)
+19:29:35 Sep 07 2026 <mosfet> done (385 sec)
+19:30:07 Sep 07 2026 <mosfet> submitted to the batch system
+19:30:08 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+19:31:35 Sep 07 2026 <mosfet> done (88 sec)
+19:32:21 Sep 07 2026 <mosfet> submitted to the batch system
+19:32:22 Sep 07 2026     job 13 <sdevice> started on host 'cdsl02.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp13_des.cmd"
+19:38:28 Sep 07 2026 +++ job 13 <sdevice> done: exit(0)
+19:38:31 Sep 07 2026 <mosfet> done (370 sec)

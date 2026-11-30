@@ -1,0 +1,100 @@
+###########################################
+# Sentaurus Visual V-2023.12.
+# Tcl log file.
+#------------------------------------------
+# Date: Sep 07, 2026. 20:05:48.
+# Version: 35.2.8515123 (2.8515123)
+# Mode: Interactive (GUI).
+# Hostname: cdsl02.cdsl.iitbbs.ac.in.
+# Machine: Linux, x86_64, x86_64.
+# Kernel: 5.14.0-503.11.1.el9_5.x86_64.
+###########################################
+
+load_file /home/cdsllab/ieda_lab_11/mosfet_10b/BV_n13_des.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> BV_n13_des
+load_file /home/cdsllab/ieda_lab_11/mosfet_10b/BV_n21_des.plt
+#-> BV_n21_des
+load_file /home/cdsllab/ieda_lab_11/mosfet_10b/IdVd_n16_des.plt
+#-> IdVd_n16_des
+load_file /home/cdsllab/ieda_lab_11/mosfet_10b/IdVd_n17_des.plt
+#-> IdVd_n17_des
+load_file /home/cdsllab/ieda_lab_11/mosfet_10b/IdVd_n25_des.plt
+#-> IdVd_n25_des
+load_file /home/cdsllab/ieda_lab_11/mosfet_10b/IdVd_n26_des.plt
+#-> IdVd_n26_des
+load_file /home/cdsllab/ieda_lab_11/mosfet_10b/IdVg_n3_des.plt
+#-> IdVg_n3_des
+load_file /home/cdsllab/ieda_lab_11/mosfet_10b/IdVg_n23_des.plt
+#-> IdVg_n23_des
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {BV_n13_des} -plot Plot_1
+#-> Curve_1
+export_view /home/cdsllab/ieda_lab_11/images/q10/b/V_brkdwn/qf_0.png -plots {Plot_1} -format png
+#-> 0
+export_curves {Curve_1} -plot Plot_1 -filename /home/cdsllab/ieda_lab_11/images/q10/b/V_brkdwn/qf_0.csv -format csv
+#-> /home/cdsllab/ieda_lab_11/images/q10/b/V_brkdwn/qf_0.csv
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {BV_n21_des} -plot Plot_1
+#-> Curve_1
+export_view /home/cdsllab/ieda_lab_11/images/q10/b/V_brkdwn/qf_r.png -plots {Plot_1} -format png
+#-> 0
+export_curves {Curve_1} -plot Plot_1 -filename /home/cdsllab/ieda_lab_11/images/q10/b/V_brkdwn/qf_r.csv -format csv
+#-> /home/cdsllab/ieda_lab_11/images/q10/b/V_brkdwn/qf_r.csv
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+create_curve -axisX {gate OuterVoltage} -axisY {gate TotalCurrent} -dataset {IdVg_n3_des} -plot Plot_1
+#-> Curve_1
+create_curve -axisX {gate OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVg_n3_des} -plot Plot_1
+#-> Curve_2
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+export_view /home/cdsllab/ieda_lab_11/images/q10/b/Vth/qf_0.png -plots {Plot_1} -format png
+#-> 0
+export_curves {Curve_2} -plot Plot_1 -filename /home/cdsllab/ieda_lab_11/images/q10/b/Vth/qf_0.csv -format csv
+#-> /home/cdsllab/ieda_lab_11/images/q10/b/Vth/qf_0.csv
+remove_curves -plot Plot_1 {Curve_2}
+#-> Curve_2
+create_curve -axisX {gate OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVg_n23_des} -plot Plot_1
+#-> Curve_1
+export_view /home/cdsllab/ieda_lab_11/images/q10/b/Vth/qf_r.png -plots {Plot_1} -format png
+#-> 0
+export_curves {Curve_1} -plot Plot_1 -filename /home/cdsllab/ieda_lab_11/images/q10/b/Vth/qf_r.csv -format csv
+#-> /home/cdsllab/ieda_lab_11/images/q10/b/Vth/qf_r.csv
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_n16_des} -plot Plot_1
+#-> Curve_1
+export_view /home/cdsllab/ieda_lab_11/images/q10/b/Id_Off/qf_0.png -plots {Plot_1} -format png
+#-> 0
+export_curves {Curve_1} -plot Plot_1 -filename /home/cdsllab/ieda_lab_11/images/q10/b/Id_Off/qf_0.csv -format csv
+#-> /home/cdsllab/ieda_lab_11/images/q10/b/Id_Off/qf_0.csv
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_n17_des} -plot Plot_1
+#-> Curve_1
+export_view /home/cdsllab/ieda_lab_11/images/q10/b/Id_on/qf_0.png -plots {Plot_1} -format png
+#-> 0
+export_curves {Curve_1} -plot Plot_1 -filename /home/cdsllab/ieda_lab_11/images/q10/b/Id_on/qf_0.csv -format csv
+#-> /home/cdsllab/ieda_lab_11/images/q10/b/Id_on/qf_0.csv
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_n25_des} -plot Plot_1
+#-> Curve_1
+export_view /home/cdsllab/ieda_lab_11/images/q10/b/Id_Off/qf_r.png -plots {Plot_1} -format png
+#-> 0
+export_curves {Curve_1} -plot Plot_1 -filename /home/cdsllab/ieda_lab_11/images/q10/b/Id_Off/qf_r.csv -format csv
+#-> /home/cdsllab/ieda_lab_11/images/q10/b/Id_Off/qf_r.csv
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_n26_des} -plot Plot_1
+#-> Curve_1
+export_view /home/cdsllab/ieda_lab_11/images/q10/b/Id_on/qf_r.png -plots {Plot_1} -format png
+#-> 0
+export_curves {Curve_1} -plot Plot_1 -filename /home/cdsllab/ieda_lab_11/images/q10/b/Id_on/qf_r.csv -format csv
+#-> /home/cdsllab/ieda_lab_11/images/q10/b/Id_on/qf_r.csv
+exit 0
+ 

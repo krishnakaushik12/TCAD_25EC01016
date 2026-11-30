@@ -1,0 +1,2260 @@
+****************************************************************************
+***                           Sentaurus Device                           ***
+***                          Version V-2023.12                           ***
+***                      (2.8515123, x86_64, Linux)                      ***
+***                                                                      ***
+***                       Copyright (C) 1994-2023                        ***
+***                            Synopsys, Inc.                            ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+Compiled Mon Oct 30 07:24:06 PDT 2023 on sce-tcad-build01 (x86_64, Linux)
+
+	Running on machine with the following configuration:
+	Host Name: cdsl02.cdsl.iitbbs.ac.in
+	Operating System: Linux rel. 5.14.0-503.11.1.el9_5.x86_64 ver. #1 SMP PREEMPT_DYNAMIC Mon Sep 30 11:54:45 EDT 2024
+	Machine Type: x86_64
+	Process ID: 1031609
+	Number of processors: 28
+	Domain Name: cdsl.iitbbs.ac.in
+	Date: Mon Sep  7 20:03:20 2026  (IST)
+
+Parsing "/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib/Molefraction.txt"
+Inputfile = pp17_des.cmd
+Mon Sep  7 20:03:21 2026: checked out 1 sdevice license(s)
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_sRL.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_vsource2.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_vsource.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_SRL1.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_isource.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_pGC.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_isource2.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/bs_psource.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/ferroelectric.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/satinductor.ccf
+Parsing circuit file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/MOS_harness.ccf
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/MOS_harness.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/satinductor.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm/ferroelectric.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/bs_psource.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_isource2.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_pGC.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_isource.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_SRL1.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_vsource.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_vsource2.so.linux64
+Loading shared object file /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice/sd_hb_sRL.so.linux64
+Mon Sep  7 20:03:21 2026: checked out 1 sdevice-parallel license(s)
+Mon Sep  7 20:03:21 2026: checked out 1 sparallel license(s)
+
+Input source: pp17_des.cmd
+
+===============================
+
+Output file: n17_des.log
+
+
+GlobalParameter {
+}
+no ACExtract file
+
+PMIPath file: /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice-35.2.8515123 /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice
+
+CMIPath file: /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/sdevice /cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/lib/scm
+
+SPICEPath file: /cad/synopsys/sentaurus/V-2023.12/tcad/current/lib/sdevice-35.2.8515123/spice
+
+no DevicePath file
+
+no CIRCUITSAVENAME file
+
+no CIRCUITLOADNAME file
+
+Numerical parameters:
+  Absolute error : 
+    Poisson : 1.0000e-03
+    eqPoisson : 1.0000e-03
+    Electron : 1.0000e-05
+    Hole : 1.0000e-05
+    Photon-Rate-Equation : 1.0000e-07
+    Photon-Phase-Equation : 1.0000e-05
+    Rate-Stabilize-Equation : 1.0000e-07
+    QW-Scattering-Equations : 1.0000e-05
+    QW-eScattering-Equation : 1.0000e-05
+    QW-hScattering-Equation : 1.0000e-05
+    Optical Problem : 1.0000e-03
+    Wavelength : 1.0000e-03
+    Bandstructure : 1.0000e-03
+    EmissionTable : 1.0000e-03
+    DephasingRates : 1.0000e-03
+    Photon Recycling : 1.0000e-03
+    Electron-Temperature : 1.0000e-04
+    Hole-Temperature : 1.0000e-04
+    Lattice-Hole-Electron-Temperature : 1.0000e-03
+    Circuit : 1.0000e-03
+    TCircuit : 1.0000e-03
+    Contact : 1.0000e-03
+    TContact : 1.0000e-03
+    Continuation : 1.0000e-03
+    eLaplace : 1.0000e-03
+    hLaplace : 1.0000e-03
+    tLaplace : 1.0000e-03
+    electron quasi-fermi-potential : 1.0000e-03
+    hole quasi-fermi-potential : 1.0000e-03
+    MonteCarlo : 1.0000e-03
+    MCPoissonPDE : 1.0000e-03
+    eQuantumPotential : 1.0000e-03
+    hQuantumPotential : 1.0000e-03
+    quasi-fermi-potential : 1.0000e-03
+    ConductiveInsulator : 1.0000e-03
+    ContactAndConductiveInsulator : 1.0000e-03
+    SingletExciton : 1.0000e-05
+    FEPolarization : 1.0000e-05
+    FEPolarizationX : 1.0000e-05
+    FEPolarizationY : 1.0000e-05
+    FEPolarizationZ : 1.0000e-05
+    FEPolDivFree : 1.0000e-03
+    eHopping : 1.0000e-03
+    hHopping : 1.0000e-03
+    HydrogenAtom : 1.0000e-03
+    HydrogenMolecule : 1.0000e-03
+    HydrogenIon : 1.0000e-03
+    HydrogenSpeciesA : 1.0000e-03
+    HydrogenSpeciesB : 1.0000e-03
+    HydrogenSpeciesC : 1.0000e-03
+    HydrogenSiliconBondOccupation : 1.0000e-03
+    TrapPDE : 1.0000e-03
+    eSHEDistribution : 1.0000e-03
+    hSHEDistribution : 1.0000e-03
+    Landau-Lifshitz-Gilbert[theta] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[phi] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[x] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[y] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[z] : 1.0000e-03
+    Mechanics : 1.0000e-03
+    ExternalTransportSolver : 1.0000e-03
+    ReactionDiffusionPDE : 1.0000e-03
+    eDensity_Valley1 : 1.0000e-05
+    eDensity_Valley2 : 1.0000e-05
+    eDensity_Valley3 : 1.0000e-05
+    eDensity_Valley4 : 1.0000e-05
+    hDensity_Valley1 : 1.0000e-05
+    hDensity_Valley2 : 1.0000e-05
+    hDensity_Valley3 : 1.0000e-05
+    hDensity_Valley4 : 1.0000e-05
+    eMVTransitionRate : 1.0000e-05
+    hMVTransitionRate : 1.0000e-05
+  RelErrControl (Reference error): 
+    Poisson : 0.025852
+    eqPoisson : 1
+    Electron : 1.0000e+08
+    Hole : 1.0000e+08
+    Photon-Rate-Equation : 1.0000e-07
+    Photon-Phase-Equation : 1
+    Rate-Stabilize-Equation : 1.0000e-07
+    QW-Scattering-Equations : 1.0000e+10
+    QW-eScattering-Equation : 1.0000e+10
+    QW-hScattering-Equation : 1.0000e+10
+    Optical Problem : 1
+    Wavelength : 1
+    Bandstructure : 1
+    EmissionTable : 1
+    DephasingRates : 1
+    Photon Recycling : 1
+    Electron-Temperature : 3.0000e+02
+    Hole-Temperature : 3.0000e+02
+    Lattice-Hole-Electron-Temperature : 3.0000e+02
+    Circuit : 1
+    TCircuit : 1
+    Contact : 0.025852
+    TContact : 1
+    Continuation : 1
+    eLaplace : 1
+    hLaplace : 1
+    tLaplace : 1
+    electron quasi-fermi-potential : 0.025852
+    hole quasi-fermi-potential : 0.025852
+    MonteCarlo : 1
+    MCPoissonPDE : 1
+    eQuantumPotential : 0.025852
+    hQuantumPotential : 0.025852
+    quasi-fermi-potential : 0.025852
+    ConductiveInsulator : 1
+    ContactAndConductiveInsulator : 1
+    SingletExciton : 1.0000e+10
+    FEPolarization : 0.025852
+    FEPolarizationX : 0.025852
+    FEPolarizationY : 0.025852
+    FEPolarizationZ : 0.025852
+    FEPolDivFree : 1
+    eHopping : 0.025852
+    hHopping : 0.025852
+    HydrogenAtom : 1.0000e+10
+    HydrogenMolecule : 1.0000e+10
+    HydrogenIon : 1.0000e+10
+    HydrogenSpeciesA : 1.0000e+10
+    HydrogenSpeciesB : 1.0000e+10
+    HydrogenSpeciesC : 1.0000e+10
+    HydrogenSiliconBondOccupation : 1
+    TrapPDE : 1.0000e-05
+    eSHEDistribution : 0.025852
+    hSHEDistribution : 0.025852
+    Landau-Lifshitz-Gilbert[theta] : 1
+    Landau-Lifshitz-Gilbert[phi] : 1
+    Landau-Lifshitz-Gilbert[x] : 1
+    Landau-Lifshitz-Gilbert[y] : 1
+    Landau-Lifshitz-Gilbert[z] : 1
+    Mechanics : 1
+    ExternalTransportSolver : 1
+    ReactionDiffusionPDE : 1
+    eDensity_Valley1 : 1.0000e+10
+    eDensity_Valley2 : 1.0000e+10
+    eDensity_Valley3 : 1.0000e+10
+    eDensity_Valley4 : 1.0000e+10
+    hDensity_Valley1 : 1.0000e+10
+    hDensity_Valley2 : 1.0000e+10
+    hDensity_Valley3 : 1.0000e+10
+    hDensity_Valley4 : 1.0000e+10
+    eMVTransitionRate : 1.0000e+10
+    hMVTransitionRate : 1.0000e+10
+  Relative error : 6 digits
+  Without checked transient error
+  Max. #iterations : 15
+  LineSearchDamping=1
+  #undamped iterations : 8
+  No incomplete Newton
+  transient method : TR-BDF
+  Linear solver : Super
+  Linear solver for AC analysis : blocked decomposition
+  Linear solver for SHEDistribution Model : Super
+  use linear extrapolation in transient/quasistationary computations
+  use complex supernodal in ac-analysis (if possible)
+  do not use smoothed PDE's in transient/quasistationary computations
+  use automatic coupling of contact/circuit stuff
+  Spice temperature: 3.0015e+02
+  Spice nominal temperature of parameter measurements: 3.0015e+02
+  Spice minimum conductance gmin: 1.0000e-12
+  Terminate simulation immediately if a solve command fails.
+  Use 64 bit (double) normal precision floating point arithmetic.
+  Mininum |rhs| : 1.0000e-05
+  Maximum |rhs| (transient): 1.0000e+15
+  Maximum |rhs| (non-transient): 1.0000e+100
+  Maximum |rhs| factor : 1.0000e+10
+  Maximum |rhs| factor1 : 1.0000e+100
+  Lattice Temperature Range : (50,5.0000e+03)
+  Carrier Temperature Range : (10,8.0000e+04)
+  SHESORError : 0.0000e+00
+  Simplified first order SHE of BTE will be solved
+  SHERefinementCutoff : 20
+  No user dependencies.
+  Number of assembly threads: 4 (command line max_threads)
+  Number of solver threads: 4 (command line max_threads)
+  Thread stacksize: 1000000 bytes (default)
+  Go serial if not enough parallel licenses are available.
+  Model: Math  Switched on
+
+Default device parameters:
+  Electrodes:
+    "source" : 0.0000e+00 V (Ohmic), area factor : 1
+    "drain" : 0.0000e+00 V (Ohmic), area factor : 1
+    "gate" : 0.0000e+00 V (Ohmic), area factor : 1
+  RayTrace Boundaries:
+  Files:
+    no Boundary file
+    Grid file: n1_msh.tdr
+    no Doping file
+    no MobilityDoping file
+    MIMCurrent file: pp17_des_mimcur_des.plt
+    no MIMDefects file
+    no InitialDefects file
+    no CyclicNorm file
+    no MIMBand file
+    MIMSensitivity file: pp17_des_mimsa_des.tdr
+    no Load file
+    no Save file
+    Plot file: n17_des.tdr
+    no DevFieldsName file
+    AutoNewtonPlot file: n17_des_%ld_des.tdr
+    no Path file
+    no Lifetime file
+    no Temperature file
+    Current file: n17_des.plt
+    no PMIUserFields file
+    no Extraction file
+    no ModelParameters file
+    ParameterPath directories: 
+    no Piezo file
+    no mcDOS file
+    no ModeGain file
+    no Optical emission table for stimulated emission file
+    no Optical emission table for spontaneous emission file
+    no Optical emission table for photon phase change coefficient file
+    no EmissionTable file
+    no DephasingRates file
+    no OpticalFarField file
+    no OpticalIntensityPattern file
+    no SaveOpticalIntensityPattern file
+    no IlluminationSpectrum file
+    no SpectralPlot file
+    no OpticalSolverInput file
+    no OpticalGenerationInput file
+    no OpticalGenerationOutuput file
+    no OptGenTransientScaling file
+    no MonteCarloInput file
+    no MonteCarloOutput file
+    no ACPlot file
+-----------------------------------------------
+  Numerical parameters:
+    With avalanche derivatives
+    Using New Plot Names
+    Using old wavelength search algorithm
+    Do not reinitialize quasi Fermi potentials in quasi-stationary simulations
+    Ignore ionization integral constraints
+    Without diagonal preconditioning
+    With Scharfetter-Gummel Discretization
+    Relative error : 6 digits
+    Delta for numerical tunnelling derivatives : 1.0000e-03
+    CdensityMin: 1.0000e-20
+    Do not compute breakdown paths, ionization integrals, and Off-state Breakdown Analysis (OBA)
+    QuasiFermiPotential is used for Contact Equation
+    With usage of best vertex in element (maximum element-vertex volume angle) for impact ionization models
+-----------------------------------------------
+-----------------------------------------------
+  Physical models:
+    Without incomplete ionization
+    Use Si parameters
+    TATNonlocalPathNC = 0.0000e+00
+    With SRH-Recombination
+      Without field dependent lifetimes
+      With doping dependent lifetimes
+      With temperature dependent lifetimes (power law)
+    Without CDL-Recombination
+    With optical generation computation 
+    Without Band-to-Band-Tunneling
+    With Auger-Recombination (without Generation)
+    Without Radiative Recombination
+    Without Surface-Recombination
+    Without Trap-Assisted-Auger-Recombination
+    PMI recombination models: none
+    Without thermal resistance interfaces
+    Without distributed resistance interfaces for electrons
+    Without distributed resistance interfaces for holes
+    Without Piezo
+    Without Anisotropic Material Properties
+    Without Avalanche-Generation 
+    Without Alpha Particle
+    Without Heavy Ion
+    Without polarization
+    Volume charge density: 0.0000e+00 cm^-3
+    Device Temperature = 3.0000e+02 K
+    Electron Quasi Fermi Potential: 0.0000e+00 V
+    Hole Quasi Fermi Potential: 0.0000e+00 V
+    Without MagneticField
+    With SingletExciton Barrier Type
+    Fermi Statistic 
+    Intrinsic density models:
+      default bandgap model
+      Bandgap narrowing model: OldSlotboom with bandgap narrowing (Fermi)
+    default affinity model
+    default effective mass model
+    Electron mobility:
+      Doping dependence:
+        Default
+      no Carrier-Carrier scattering
+      no bulk trap Coulomb scattering 
+      E_normal dependence:
+        Lombardi
+      Without ThinLayer mobility model
+      High-field mobility: Caughey-Thomas saturation model, using gradient quasi-Fermi potential
+      Einstein relation for diffusivity-mobility ratio
+      no band tail high-field mobility
+    Hole mobility:
+      Doping dependence:
+        Default
+      no Carrier-Carrier scattering
+      no bulk trap Coulomb scattering 
+      E_normal dependence:
+        Lombardi
+      Without ThinLayer mobility model
+      High-field mobility: Caughey-Thomas saturation model, using gradient quasi-Fermi potential
+      Einstein relation for diffusivity-mobility ratio
+      no band tail high-field mobility
+    Energy relaxation time model: according to formula in parameter file
+    Schottky resistance model: default bult-in model
+    Lattice thermal conductivity model: according to formula in parameter file
+    Metal Resistivity model: according to formula in parameter file
+    Thermo Electric Power model: extraploted Si data
+    Metal Thermo Electric Power model: MetalThermoElectricPower model not defined
+    Lattice heat capacity model: temperature dependent
+    no piezoelectric polarization model
+    Without default parameters from file (use built-in default parameters)
+-----------------------------------------------
+- - - - - - - - - - - - - - - - - - - - - - - - 
+  The following Physical models have been specified
+              for Interface = 'R.GateOx/R.Substrate'
+    Without thermal resistance interfaces
+    Without distributed resistance interfaces for electrons
+    Without distributed resistance interfaces for holes
+    With Charges:
+      Uniform Surface Conc = 0.0000e+00 cm^-2
+- - - - - - - - - - - - - - - - - - - - - - - -
+  Process information for extraction purposes:
+    none
+  Plot variables:
+    eDensity
+    hDensity
+    eCurrentDensity/Vector
+    hCurrentDensity/Vector
+    ElectricField/Vector
+    ElectrostaticPotential
+    SpaceCharge
+    DopingConcentration
+    DonorConcentration
+    AcceptorConcentration
+    eMobility
+    eVelocity
+    ConductionBandEnergy
+    ValenceBandEnergy
+
+------------------------------------------------
+  NoisePlot variables:
+    none
+  Plot groups:
+    none
+
+------------------------------------------------
+  CurrentPlot variables:
+    none
+Devices:
+Systems:
+Solve :
+ Poisson
+Coupled ( Digits : 6, Max. #iterations : 100, 
+    Solver : Super,
+    #undamped iterations : 8 
+    )
+    { Poisson Electron Hole } 
+Quasistationary ( Digits : 6, Max. #iterations : 15, 
+      Initial step in t : 1.0000e-03, 
+      Minimum step in t : 1.0000e-06, Maximum step in t : 0.05, 
+      Increment : 1.5, Decrement : 2, 
+      Goal values :
+        Contact gate : 1.5V
+    )
+  {
+    Coupled ( Digits : 6, Max. #iterations : 15, 
+        Solver : Super,
+        #undamped iterations : 8 
+        )
+        { Poisson Electron Hole } 
+  }
+Quasistationary ( Digits : 6, Max. #iterations : 15, 
+      Initial step in t : 0.01, 
+      Minimum step in t : 1.0000e-05, Maximum step in t : 0.05, 
+      Increment : 1.3, Decrement : 2, 
+      Goal values :
+        Contact drain : 0.4V
+    )
+  {
+    Coupled ( Digits : 6, Max. #iterations : 15, 
+        Solver : Super,
+        #undamped iterations : 8 
+        )
+        { Poisson Electron Hole } 
+  }
+
+===============================
+
+Reading grid 'n1_msh.tdr' ... 
+  coordinate system: UCS, 3d_sprocess (x is device down direction)
+  use coordinate system as is (no transformation)
+  TDR format
+  Number of grid points is 7192.
+done.
+
+Adding interfaces and contacts .... done.
+
+Computing edges ...
+  Number of edges: 21378
+done.
+Computing boxes ...
+
+  CVPL_AverageBoxMethod = TRUE 
+   
+  Boxmethod Parallel Computing: nbThreads = 4 
+
+  Computing Delaunay coefficients ...   done.
+  Delaunay coefficients time: (wallclock = 0.0000e+00 s, tcpu = 0.0000e+00 s)
+
+  Parallel Computing Voronoi faces, coefficients, and measures ... 
+  CVPL_Algorithm = TRUE 
+
+    Computing Obtuse Elements ... 
+     Obtuse Elements time:  tcpu = 0.0000e+00 s
+      New Parameters time: (wallclock = 0.0000e+00 s, tcpu = 0.0000e+00 s)
+
+Info for all regions (NumberOfRegions = 9):
+        ElementWithMinVolume(   783) Vertex0( 4337)(-4.873047e-03, 1.450000e-01) Volume = 2.975464e-08 um3 (2.23e-07 from TotalVolume)
+          ElementWithMinEdge(     2) Vertex0(  654)(-4.873047e-03, 1.054688e-01) Length = 1.269531e-04 um
+              MaxFlatElement( 14027) Vertex0( 7179)(-5.500000e-02, 7.401900e-02)  Angle = 4.156592e+01 degrees
+         ElementWithMinAngle( 14024) Vertex0( 7178)(-6.121300e-02, 7.878700e-02)  Angle = 2.105093e+00 degrees
+   ElementWithMaxQualityEdge( 14024) Vertex0( 7178)(-6.121300e-02, 7.878700e-02)    R/L = 1.361191e+01 
+ ElementWithMaxQualityHeight( 14024) Vertex0( 7178)(-6.121300e-02, 7.878700e-02)    R/H = 1.715824e+01 
+
+Info for semiconductor regions (NumberOfRegions = 2):
+        ElementWithMinVolume(  8563) Vertex0( 4388)(-0.000000e+00, 1.445312e-01) Volume = 3.204346e-08 um3 (2.40e-07 from TotalVolume)
+          ElementWithMinEdge(  3801) Vertex0(  317)( 1.367187e-04, 9.375000e-02) Length = 1.367187e-04 um
+              MaxFlatElement(  9689) Vertex0( 5162)( 7.929687e-03, 1.562500e-01)  Angle = 6.031686e+01 degrees
+         ElementWithMinAngle(  8651) Vertex0( 4610)(-0.000000e+00, 1.582031e-01)  Angle = 4.004173e+00 degrees
+   ElementWithMaxQualityEdge(  8651) Vertex0( 4610)(-0.000000e+00, 1.582031e-01)    R/L = 7.160336e+00 
+ ElementWithMaxQualityHeight(  8651) Vertex0( 4610)(-0.000000e+00, 1.582031e-01)    R/H = 7.177857e+00 
+
+   NumberOfEdges              =  21378 
+   NumberOfGeometricalEdges   =  21331 
+   NumberOfDoubleEdges        =      0 
+   MaxNumberOfEdgesPerVertex  =      8; vertex(110) = (-4.328125e-02,  7.421875e-02) [um]
+   MaxNumberOfElementsPerEdge =      2; edge(0) = (653, 657) 
+                                        vertex(653) = (-4.873047e-03,  1.050000e-01) [um]
+                                        vertex(657) = (-4.316406e-03,  1.054688e-01) [um]
+
+                        NumberOfVertices =   7239 
+                        NumberOfElements =  14140 
+                       NumberOfTriangles =  14140  (100.00 %)
+                      NumberOfRectangles =      0  ( 0.00 %)
+                  NumberOfObtuseElements =     26  ( 0.18 %)
+             NumberOfNonDelaunayElements =      0  ( 0.00 %)
+
+  VertexWithMaxMeasure( 7121)( 4.287500e-01, 6.250000e-02)
+  MaxVertMeasure(1.113281e-03)/VertVolume(5.566406e-04) = 2.00e+00
+
+
+/-------- Region non-Delaunay elements --------------------------------------------------------------------------
+ Region               Volume      BoxMethodVolume  DeltaVolume  Elements  non-Delaunay      non-DelaunayVolume 
+  name                 [um2]          [um2]           [%]                   Elements              [um2]   [%]   
+ ----------------------------------------------------------------------------------------------------------------
+ R.GateOx          2.0000000e-04  2.0000000e-04     1.9e-12       840       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.STI.Left        4.5000000e-03  4.5000000e-03     1.9e-13       321       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Spacer.Right    2.2488175e-03  2.2488175e-03     4.2e-12       824       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Silicide.Right  6.0000000e-04  6.0000000e-04     2.0e-13        96       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Poly            2.6000000e-03  2.6000000e-03     2.4e-12      1334       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.STI.Right       4.5000000e-03  4.5000000e-03     3.2e-13       319       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Substrate       1.1600000e-01  1.1600000e-01     1.1e-11      9490       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Spacer.Left     2.2488175e-03  2.2488175e-03     4.5e-12       820       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ R.Silicide.Left   6.0000000e-04  6.0000000e-04     2.0e-14        96       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ ................................................................................................................
+ Total             1.3349763e-01  1.3349763e-01     1.2e-11     14140       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+\----------------------------------------------------------------------------------------------------------------
+    done.
+  done.
+  (times: wallclock = 0.0000e+00 s, tcpu = 0.01 s)
+done.
+Reading doping 'n1_msh.tdr' (TDR format) ...
+done.
+done.
+
+
+=======
+Region: "R.GateOx"
+  (material is "Oxide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Poly"
+  (material is "PolySi")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.STI.Left"
+  (material is "Oxide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.STI.Right"
+  (material is "Oxide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Silicide.Left"
+  (material is "Silicide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Silicide.Right"
+  (material is "Silicide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Spacer.Left"
+  (material is "Nitride")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Spacer.Right"
+  (material is "Nitride")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "R.Substrate"
+  (material is "Silicon")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.GateOx/R.Poly"
+  (material interface is "Oxide/PolySi")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.GateOx/R.Spacer.Left"
+  (material interface is "Oxide/Nitride")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.GateOx/R.Spacer.Right"
+  (material interface is "Oxide/Nitride")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.GateOx/R.Substrate"
+  (material interface is "Oxide/Silicon")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Poly/R.Spacer.Left"
+  (material interface is "PolySi/Nitride")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Spacer.Right/R.Poly"
+  (material interface is "Nitride/PolySi")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.STI.Left/R.Substrate"
+  (material interface is "Oxide/Silicon")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.STI.Right/R.Substrate"
+  (material interface is "Oxide/Silicon")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Spacer.Left/R.Silicide.Left"
+  (material interface is "Nitride/Silicide")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Substrate/R.Silicide.Left"
+  (material interface is "Silicon/Silicide")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Spacer.Right/R.Silicide.Right"
+  (material interface is "Nitride/Silicide")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Silicide.Right/R.Substrate"
+  (material interface is "Silicide/Silicon")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Substrate/R.Spacer.Left"
+  (material interface is "Silicon/Nitride")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "R.Spacer.Right/R.Substrate"
+  (material interface is "Nitride/Silicon")
+================
+  Constants are not modified and equal to default ones
+
+==========
+Electrode: "drain"
+==========
+  Constants are not modified and equal to default ones
+
+==========
+Electrode: "gate"
+==========
+  Constants are not modified and equal to default ones
+
+==========
+Electrode: "source"
+==========
+  Constants are not modified and equal to default ones
+
+
+Acceptor and donor concentrations (AcceptorConcentration, DonorConcentration):
+    computed based on the following species from the doping file:
+        ArsenicActiveConcentration (donor)
+        BoronActiveConcentration (acceptor)
+Net doping concentration (DopingConcentration):
+    obtained from doping file
+Total doping concentration (TotalConcentration):
+    recomputed from acceptor and donor concentrations
+
+
+
+With Constant Reference Potential:
+  Parameters of Reference Semiconductor:
+    The Electron Affinity: 4.07274
+    The Band Gap: 1.10821
+    The Electron DOS: 2.8583e+19
+    The Hole DOS: 3.1046e+19
+  The Constant Reference Potential: 4.62578
+
+===============================
+Starting solve of next problem:
+ Poisson
+===============================
+
+Computing poisson-equation 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.17e+02                                                      0.01
+    1      1.51e+01   1.00e+00   9.50e+00   1.81e+06    0         1      0.02
+    2      2.11e+00   1.00e+00   6.15e+00   1.82e+06    0         1      0.03
+    3      2.08e+00   1.00e+00   4.24e+00   1.53e+06    0         1      0.03
+    4      2.26e-01   1.00e+00   5.07e-01   1.22e+05    0         1      0.04
+    5      3.87e-03   1.00e+00   1.48e-02   4.47e+03    0         1      0.05
+    6      1.09e-06   1.00e+00   1.52e-04   4.01e+01    0         1      0.06
+Finished, because...
+|RHS| less than 1.0000E-05.
+
+Accumulated times:
+Assembly time:        0.04 s
+Solve time:      0.02 s
+Total time:      0.06 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -1.322E-18         0.000E+00       -1.322E-18
+ gate         0.000E+00      -3.772E-37         3.772E-37        0.000E+00
+ source       0.000E+00       2.545E-18         0.000E+00        2.545E-18
+
+
+===============================
+Starting solve of next problem:
+Coupled ( Digits : 6, Max. #iterations : 100, 
+    Solver : Super,
+    #undamped iterations : 8 
+    )
+    { Poisson Electron Hole } 
+===============================
+
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      7.14e-05                                                      0.04
+    1      3.18e-04   1.00e+00   2.35e-08   1.57e-02    0         1      0.16
+Finished, because...
+Error smaller than 1 ( 1.5669E-02 ).
+
+Accumulated times:
+Assembly time:        0.10 s
+Solve time:      0.06 s
+Total time:      0.16 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       1.408E-17         0.000E+00        1.408E-17
+ gate         0.000E+00      -2.868E-36         2.868E-36        0.000E+00
+ source       0.000E+00      -2.708E-17         0.000E+00       -2.708E-17
+
+
+===============================
+Starting solve of next problem:
+Quasistationary ( Digits : 6, Max. #iterations : 15, 
+      Initial step in t : 1.0000e-03, 
+      Minimum step in t : 1.0000e-06, Maximum step in t : 0.05, 
+      Increment : 1.5, Decrement : 2, 
+      Goal values :
+        Contact gate : 1.5V
+    )
+  {
+    Coupled ( Digits : 6, Max. #iterations : 15, 
+        Solver : Super,
+        #undamped iterations : 8 
+        )
+        { Poisson Electron Hole } 
+  }
+===============================
+
+Computing step from t=0.0000e+00 to t=1.0000e-03 (Stepsize: 1.0000e-03) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      5.34e+08                                                      0.05
+    1      6.72e+06   1.00e+00   1.66e-02   4.78e+03    0         1      0.17
+    2      5.03e+02   1.00e+00   2.17e-04   5.85e+01    0         1      0.29
+    3      2.77e-04   1.00e+00   1.68e-08   5.58e-03    0         1      0.40
+Finished, because...
+Error smaller than 1 ( 5.5784E-03 ).
+
+Accumulated times:
+Assembly time:        0.22 s
+Solve time:      0.18 s
+Total time:      0.40 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       2.399E-18         0.000E+00        2.399E-18
+ gate         1.500E-03      -3.350E-36         3.350E-36        0.000E+00
+ source       0.000E+00      -3.673E-17         0.000E+00       -3.673E-17
+
+Computing step from t=1.0000e-03 to t=2.4111e-03 (Stepsize: 1.4111e-03) :
+Extrapolating values for t = 2.4111e-03 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.41e+05                                                      0.05
+    1      2.76e+00   1.00e+00   7.24e-06   4.17e+00    0         1      0.17
+    2      4.12e-04   1.00e+00   7.98e-11   3.42e-05    0         1      0.29
+Finished, because...
+Error smaller than 1 ( 3.4186E-05 ).
+
+Accumulated times:
+Assembly time:        0.17 s
+Solve time:      0.12 s
+Total time:      0.29 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -1.014E-17         0.000E+00       -1.014E-17
+ gate         3.617E-03      -2.843E-36         2.843E-36        0.000E+00
+ source       0.000E+00      -2.105E-17         0.000E+00       -2.105E-17
+
+Computing step from t=2.4111e-03 to t=4.4651e-03 (Stepsize: 2.0540e-03) :
+Extrapolating values for t = 4.4651e-03 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      2.92e+05                                                      0.04
+    1      1.32e+01   1.00e+00   1.52e-05   8.73e+00    0         1      0.16
+    2      3.10e-04   1.00e+00   3.61e-10   1.50e-04    0         1      0.28
+Finished, because...
+Error smaller than 1 ( 1.5008E-04 ).
+
+Accumulated times:
+Assembly time:        0.16 s
+Solve time:      0.12 s
+Total time:      0.28 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -2.328E-17         0.000E+00       -2.328E-17
+ gate         6.698E-03      -2.702E-36         2.702E-36        0.000E+00
+ source       0.000E+00      -3.521E-17         0.000E+00       -3.521E-17
+
+Computing step from t=4.4651e-03 to t=7.4547e-03 (Stepsize: 2.9896e-03) :
+Extrapolating values for t = 7.4547e-03 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.13e+05                                                      0.05
+    1      6.50e+01   1.00e+00   3.21e-05   1.85e+01    0         1      0.17
+    2      2.32e-04   1.00e+00   1.62e-09   6.70e-04    0         1      0.28
+Finished, because...
+Error smaller than 1 ( 6.7029E-04 ).
+
+Accumulated times:
+Assembly time:        0.18 s
+Solve time:      0.10 s
+Total time:      0.28 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -6.975E-17         0.000E+00       -6.975E-17
+ gate         1.118E-02      -2.925E-36         2.925E-36        0.000E+00
+ source       0.000E+00      -4.380E-17         0.000E+00       -4.380E-17
+
+Computing step from t=7.4547e-03 to t=0.0118063 (Stepsize: 4.3516e-03) :
+Extrapolating values for t = 0.0118063 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.28e+06                                                      0.05
+    1      3.17e+02   1.00e+00   6.80e-05   3.91e+01    0         1      0.17
+    2      3.76e-04   1.00e+00   7.23e-09   2.99e-03    0         1      0.29
+Finished, because...
+Error smaller than 1 ( 2.9944E-03 ).
+
+Accumulated times:
+Assembly time:        0.17 s
+Solve time:      0.11 s
+Total time:      0.29 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -3.460E-17         0.000E+00       -3.460E-17
+ gate         1.771E-02      -2.925E-36         2.925E-36        0.000E+00
+ source       0.000E+00       4.136E-17         0.000E+00        4.136E-17
+
+Computing step from t=0.0118063 to t=0.0181403 (Stepsize: 6.3340e-03) :
+Extrapolating values for t = 0.0181403 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      2.65e+06                                                      0.06
+    1      1.53e+03   1.00e+00   1.44e-04   8.28e+01    0         1      0.17
+    2      3.20e-04   1.00e+00   3.26e-08   1.34e-02    0         1      0.29
+Finished, because...
+Error smaller than 1 ( 1.3422E-02 ).
+
+Accumulated times:
+Assembly time:        0.18 s
+Solve time:      0.11 s
+Total time:      0.29 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       1.425E-16         0.000E+00        1.425E-16
+ gate         2.721E-02      -2.858E-36         2.858E-36        0.000E+00
+ source       0.000E+00       1.696E-16         0.000E+00        1.696E-16
+
+Computing step from t=0.0181403 to t=0.0273597 (Stepsize: 9.2195e-03) :
+Extrapolating values for t = 0.0273597 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      5.44e+06                                                      0.05
+    1      7.34e+03   1.00e+00   3.06e-04   1.75e+02    0         1      0.17
+    2      7.30e-04   1.00e+00   1.47e-07   6.00e-02    0         1      0.29
+Finished, because...
+Error smaller than 1 ( 6.0048E-02 ).
+
+Accumulated times:
+Assembly time:        0.17 s
+Solve time:      0.11 s
+Total time:      0.29 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       1.242E-17         0.000E+00        1.242E-17
+ gate         4.104E-02      -2.712E-36         2.712E-36        0.000E+00
+ source       0.000E+00      -4.011E-17         0.000E+00       -4.011E-17
+
+Computing step from t=0.0273597 to t=0.0407791 (Stepsize: 0.0134194) :
+Extrapolating values for t = 0.0407791 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.10e+07                                                      0.05
+    1      3.44e+04   1.00e+00   6.50e-04   3.72e+02    0         1      0.17
+    2      2.19e-01   1.00e+00   6.62e-07   2.69e-01    0         1      0.29
+Finished, because...
+Error smaller than 1 ( 2.6935E-01 ).
+
+Accumulated times:
+Assembly time:        0.17 s
+Solve time:      0.11 s
+Total time:      0.29 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -2.994E-17         0.000E+00       -2.994E-17
+ gate         6.117E-02      -3.761E-36         3.761E-36        0.000E+00
+ source       0.000E+00       4.912E-17         0.000E+00        4.912E-17
+
+Computing step from t=0.0407791 to t=0.0603119 (Stepsize: 0.0195327) :
+Extrapolating values for t = 0.0603119 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      2.14e+07                                                      0.04
+    1      1.57e+05   1.00e+00   1.39e-03   7.92e+02    0         1      0.16
+    2      5.73e+00   1.00e+00   3.00e-06   1.22e+00    0         1      0.28
+    3      3.02e-04   1.00e+00   5.68e-10   2.39e-04    0         1      0.41
+Finished, because...
+Error smaller than 1 ( 2.3931E-04 ).
+
+Accumulated times:
+Assembly time:        0.25 s
+Solve time:      0.16 s
+Total time:      0.41 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -2.321E-17         0.000E+00       -2.321E-17
+ gate         9.047E-02      -2.769E-36         2.769E-36        0.000E+00
+ source       0.000E+00       1.747E-17         0.000E+00        1.747E-17
+
+Computing step from t=0.0603119 to t=0.0878747 (Stepsize: 0.0275628) :
+Extrapolating values for t = 0.0878747 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      3.82e+07                                                      0.07
+    1      6.12e+05   1.00e+00   2.85e-03   1.62e+03    0         1      0.20
+    2      1.13e+02   1.00e+00   1.25e-05   5.11e+00    0         1      0.32
+    3      3.19e-04   1.00e+00   1.84e-09   7.70e-04    0         1      0.44
+Finished, because...
+Error smaller than 1 ( 7.7024E-04 ).
+
+Accumulated times:
+Assembly time:        0.26 s
+Solve time:      0.18 s
+Total time:      0.44 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -1.967E-17         0.000E+00       -1.967E-17
+ gate         1.318E-01      -2.703E-36         2.703E-36        0.000E+00
+ source       0.000E+00       1.853E-17         0.000E+00        1.853E-17
+
+Computing step from t=0.0878747 to t=0.126769 (Stepsize: 0.0388942) :
+Extrapolating values for t = 0.126769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.66e+07                                                      0.06
+    1      2.13e+06   1.00e+00   5.93e-03   3.40e+03    0         1      0.18
+    2      1.87e+03   1.00e+00   5.28e-05   2.24e+01    0         1      0.30
+    3      3.23e-04   1.00e+00   8.48e-09   4.39e-03    0         1      0.42
+Finished, because...
+Error smaller than 1 ( 4.3925E-03 ).
+
+Accumulated times:
+Assembly time:        0.25 s
+Solve time:      0.15 s
+Total time:      0.42 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -3.193E-17         0.000E+00       -3.193E-17
+ gate         1.902E-01      -3.123E-36         3.123E-36        0.000E+00
+ source       0.000E+00       3.738E-17         0.000E+00        3.738E-17
+
+Computing step from t=0.126769 to t=0.176769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.176769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      9.62e+07                                                      0.06
+    1      4.79e+06   1.00e+00   1.14e-02   6.63e+03    0         1      0.18
+    2      1.35e+04   1.00e+00   1.87e-04   8.58e+01    0         1      0.30
+    3      4.98e-02   1.00e+00   7.23e-08   6.26e-02    0         1      0.42
+Finished, because...
+Error smaller than 1 ( 6.2585E-02 ).
+
+Accumulated times:
+Assembly time:        0.25 s
+Solve time:      0.17 s
+Total time:      0.42 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -3.415E-17         0.000E+00       -3.415E-17
+ gate         2.652E-01      -2.357E-36         2.357E-36        0.000E+00
+ source       0.000E+00       2.822E-17         0.000E+00        2.822E-17
+
+Computing step from t=0.176769 to t=0.226769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.226769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      8.80e+07                                                      0.05
+    1      4.01e+06   1.00e+00   1.63e-02   9.57e+03    0         1      0.17
+    2      1.25e+04   1.00e+00   3.58e-04   1.76e+02    0         1      0.29
+    3      5.79e-02   1.00e+00   3.58e-07   3.34e-01    0         1      0.40
+Finished, because...
+Error smaller than 1 ( 3.3370E-01 ).
+
+Accumulated times:
+Assembly time:        0.23 s
+Solve time:      0.16 s
+Total time:      0.40 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       3.047E-17         0.000E+00        3.047E-17
+ gate         3.402E-01      -1.590E-36         1.590E-36        0.000E+00
+ source       0.000E+00      -3.793E-17         0.000E+00       -3.793E-17
+
+Computing step from t=0.226769 to t=0.276769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.276769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      9.75e+07                                                      0.05
+    1      2.46e+06   1.00e+00   2.34e-02   1.41e+04    0         1      0.17
+    2      8.49e+03   1.00e+00   7.09e-04   3.57e+02    0         1      0.29
+    3      9.93e-02   1.00e+00   1.28e-06   1.17e+00    0         1      0.41
+    4      6.38e-04   1.00e+00   1.78e-10   6.66e-05    0         1      0.54
+Finished, because...
+Error smaller than 1 ( 6.6566E-05 ).
+
+Accumulated times:
+Assembly time:        0.32 s
+Solve time:      0.22 s
+Total time:      0.54 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       4.571E-17         0.000E+00        4.571E-17
+ gate         4.152E-01      -5.018E-36         5.018E-36        0.000E+00
+ source       0.000E+00       2.320E-17         0.000E+00        2.320E-17
+
+Computing step from t=0.276769 to t=0.326769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.326769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.07e+08                                                      0.05
+    1      2.81e+06   1.00e+00   3.51e-02   2.19e+04    0         1      0.17
+    2      1.73e+04   1.00e+00   1.61e-03   7.78e+02    0         1      0.29
+    3      3.64e-01   1.00e+00   3.82e-06   3.30e+00    0         1      0.41
+    4      5.09e-04   1.00e+00   1.81e-10   9.57e-05    0         1      0.53
+Finished, because...
+Error smaller than 1 ( 9.5681E-05 ).
+
+Accumulated times:
+Assembly time:        0.30 s
+Solve time:      0.23 s
+Total time:      0.53 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -2.746E-17         0.000E+00       -2.746E-17
+ gate         4.902E-01      -2.775E-36         2.775E-36        0.000E+00
+ source       0.000E+00      -1.358E-17         0.000E+00       -1.358E-17
+
+Computing step from t=0.326769 to t=0.376769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.376769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.15e+08                                                      0.05
+    1      4.04e+06   1.00e+00   4.72e-02   3.08e+04    0         1      0.17
+    2      3.32e+04   1.00e+00   3.21e-03   1.31e+03    0         1      0.29
+    3      1.02e+00   1.00e+00   9.56e-06   7.13e+00    0         1      0.41
+    4      5.31e-04   1.00e+00   2.63e-10   1.79e-04    0         1      0.53
+Finished, because...
+Error smaller than 1 ( 1.7941E-04 ).
+
+Accumulated times:
+Assembly time:        0.30 s
+Solve time:      0.23 s
+Total time:      0.53 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       3.660E-17         0.000E+00        3.660E-17
+ gate         5.652E-01      -1.473E-36         1.473E-36        0.000E+00
+ source       0.000E+00      -6.457E-17         0.000E+00       -6.457E-17
+
+Computing step from t=0.376769 to t=0.426769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.426769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.21e+08                                                      0.05
+    1      5.95e+06   1.00e+00   4.97e-02   3.29e+04    0         1      0.17
+    2      5.73e+04   1.00e+00   4.05e-03   1.24e+03    0         1      0.29
+    3      2.78e+00   1.00e+00   1.41e-05   7.94e+00    0         1      0.43
+    4      4.61e-04   1.00e+00   3.11e-10   1.54e-04    0         1      0.54
+Finished, because...
+Error smaller than 1 ( 1.5388E-04 ).
+
+Accumulated times:
+Assembly time:        0.33 s
+Solve time:      0.21 s
+Total time:      0.54 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       4.916E-17         0.000E+00        4.916E-17
+ gate         6.402E-01      -2.820E-36         2.820E-36        0.000E+00
+ source       0.000E+00       5.423E-17         0.000E+00        5.423E-17
+
+Computing step from t=0.426769 to t=0.476769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.476769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.26e+08                                                      0.04
+    1      7.60e+06   1.00e+00   4.08e-02   2.62e+04    0         1      0.16
+    2      6.37e+04   1.00e+00   3.05e-03   6.76e+02    0         1      0.28
+    3      2.22e+00   1.00e+00   7.95e-06   3.31e+00    0         1      0.41
+    4      5.45e-04   1.00e+00   2.96e-10   1.21e-04    0         1      0.53
+Finished, because...
+Error smaller than 1 ( 1.2064E-04 ).
+
+Accumulated times:
+Assembly time:        0.30 s
+Solve time:      0.22 s
+Total time:      0.53 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       7.077E-18         0.000E+00        7.077E-18
+ gate         7.152E-01      -4.824E-36         4.824E-36        0.000E+00
+ source       0.000E+00       6.085E-17         0.000E+00        6.085E-17
+
+Computing step from t=0.476769 to t=0.526769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.526769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.31e+08                                                      0.05
+    1      6.73e+06   1.00e+00   2.90e-02   1.78e+04    0         1      0.17
+    2      2.89e+04   1.00e+00   1.65e-03   2.75e+02    0         1      0.29
+    3      2.24e-01   1.00e+00   2.28e-06   7.17e-01    0         1      0.41
+Finished, because...
+Error smaller than 1 ( 7.1732E-01 ).
+
+Accumulated times:
+Assembly time:        0.25 s
+Solve time:      0.16 s
+Total time:      0.41 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       4.349E-17         0.000E+00        4.349E-17
+ gate         7.902E-01      -2.399E-36         2.399E-36        0.000E+00
+ source       0.000E+00       2.228E-18         0.000E+00        2.228E-18
+
+Computing step from t=0.526769 to t=0.576769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.576769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.34e+08                                                      0.05
+    1      3.84e+06   1.00e+00   1.98e-02   1.17e+04    0         1      0.17
+    2      6.15e+03   1.00e+00   7.97e-04   1.06e+02    0         1      0.29
+    3      1.06e-03   1.00e+00   5.36e-07   1.30e-01    0         1      0.41
+Finished, because...
+Error smaller than 1 ( 1.3009E-01 ).
+
+Accumulated times:
+Assembly time:        0.25 s
+Solve time:      0.16 s
+Total time:      0.41 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -1.053E-16         0.000E+00       -1.053E-16
+ gate         8.652E-01      -3.247E-36         3.247E-36        0.000E+00
+ source       0.000E+00      -3.244E-17         0.000E+00       -3.244E-17
+
+Computing step from t=0.576769 to t=0.626769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.626769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.45e+08                                                      0.05
+    1      2.01e+06   1.00e+00   1.37e-02   7.91e+03    0         1      0.17
+    2      8.26e+02   1.00e+00   3.90e-04   4.44e+01    0         1      0.29
+    3      6.83e-04   1.00e+00   1.31e-07   2.46e-02    0         1      0.41
+Finished, because...
+Error smaller than 1 ( 2.4610E-02 ).
+
+Accumulated times:
+Assembly time:        0.24 s
+Solve time:      0.15 s
+Total time:      0.41 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       1.464E-17         0.000E+00        1.464E-17
+ gate         9.402E-01      -3.323E-36         3.323E-36        0.000E+00
+ source       0.000E+00       2.105E-17         0.000E+00        2.105E-17
+
+Computing step from t=0.626769 to t=0.676769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.676769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.54e+08                                                      0.05
+    1      2.12e+06   1.00e+00   9.90e-03   5.58e+03    0         1      0.17
+    2      7.69e+02   1.00e+00   2.03e-04   2.14e+01    0         1      0.29
+    3      6.58e-04   1.00e+00   3.54e-08   5.37e-03    0         1      0.40
+Finished, because...
+Error smaller than 1 ( 5.3728E-03 ).
+
+Accumulated times:
+Assembly time:        0.22 s
+Solve time:      0.18 s
+Total time:      0.40 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       7.828E-17         0.000E+00        7.828E-17
+ gate         1.015E+00      -3.291E-36         3.291E-36        0.000E+00
+ source       0.000E+00       2.321E-17         0.000E+00        2.321E-17
+
+Computing step from t=0.676769 to t=0.726769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.726769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.59e+08                                                      0.05
+    1      2.17e+06   1.00e+00   7.42e-03   4.11e+03    0         1      0.17
+    2      6.93e+02   1.00e+00   1.13e-04   1.25e+01    0         1      0.29
+    3      6.95e-04   1.00e+00   1.12e-08   2.12e-03    0         1      0.41
+Finished, because...
+Error smaller than 1 ( 2.1156E-03 ).
+
+Accumulated times:
+Assembly time:        0.23 s
+Solve time:      0.17 s
+Total time:      0.41 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       8.358E-18         0.000E+00        8.358E-18
+ gate         1.090E+00      -3.460E-36         3.460E-36        0.000E+00
+ source       0.000E+00       7.153E-17         0.000E+00        7.153E-17
+
+Computing step from t=0.726769 to t=0.776769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.776769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.62e+08                                                      0.05
+    1      2.17e+06   1.00e+00   5.78e-03   3.15e+03    0         1      0.17
+    2      6.06e+02   1.00e+00   6.72e-05   8.96e+00    0         1      0.28
+    3      1.37e-03   1.00e+00   4.41e-09   1.42e-03    0         1      0.40
+Finished, because...
+Error smaller than 1 ( 1.4167E-03 ).
+
+Accumulated times:
+Assembly time:        0.23 s
+Solve time:      0.17 s
+Total time:      0.40 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       5.473E-17         0.000E+00        5.473E-17
+ gate         1.165E+00      -3.786E-36         3.786E-36        0.000E+00
+ source       0.000E+00      -1.711E-17         0.000E+00       -1.711E-17
+
+Computing step from t=0.776769 to t=0.826769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.826769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.63e+08                                                      0.05
+    1      2.13e+06   1.00e+00   4.67e-03   2.50e+03    0         1      0.17
+    2      5.16e+02   1.00e+00   4.28e-05   7.51e+00    0         1      0.29
+    3      1.22e-03   1.00e+00   2.48e-09   1.12e-03    0         1      0.41
+Finished, because...
+Error smaller than 1 ( 1.1163E-03 ).
+
+Accumulated times:
+Assembly time:        0.24 s
+Solve time:      0.16 s
+Total time:      0.41 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       6.780E-17         0.000E+00        6.780E-17
+ gate         1.240E+00      -5.045E-36         5.045E-36        0.000E+00
+ source       0.000E+00      -9.325E-17         0.000E+00       -9.325E-17
+
+Computing step from t=0.826769 to t=0.876769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.876769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.63e+08                                                      0.05
+    1      2.06e+06   1.00e+00   3.89e-03   2.06e+03    0         1      0.17
+    2      4.29e+02   1.00e+00   2.90e-05   6.75e+00    0         1      0.28
+    3      1.39e-03   1.00e+00   2.27e-09   9.32e-04    0         1      0.41
+Finished, because...
+Error smaller than 1 ( 9.3215E-04 ).
+
+Accumulated times:
+Assembly time:        0.24 s
+Solve time:      0.17 s
+Total time:      0.41 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -4.661E-17         0.000E+00       -4.661E-17
+ gate         1.315E+00      -4.980E-36         4.980E-36        0.000E+00
+ source       0.000E+00       2.467E-17         0.000E+00        2.467E-17
+
+Computing step from t=0.876769 to t=0.926769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.926769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.62e+08                                                      0.05
+    1      1.96e+06   1.00e+00   3.34e-03   1.74e+03    0         1      0.17
+    2      3.51e+02   1.00e+00   2.09e-05   6.22e+00    0         1      0.29
+    3      1.32e-03   1.00e+00   2.79e-09   8.19e-04    0         1      0.41
+Finished, because...
+Error smaller than 1 ( 8.1904E-04 ).
+
+Accumulated times:
+Assembly time:        0.23 s
+Solve time:      0.18 s
+Total time:      0.41 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -6.105E-17         0.000E+00       -6.105E-17
+ gate         1.390E+00      -9.307E-36         9.307E-36        0.000E+00
+ source       0.000E+00       8.290E-17         0.000E+00        8.290E-17
+
+Computing step from t=0.926769 to t=0.976769 (Stepsize: 0.05) :
+Extrapolating values for t = 0.976769 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.61e+08                                                      0.04
+    1      1.85e+06   1.00e+00   2.93e-03   1.51e+03    0         1      0.16
+    2      2.83e+02   1.00e+00   1.62e-05   5.84e+00    0         1      0.28
+    3      1.30e-03   1.00e+00   3.58e-09   7.53e-04    0         1      0.39
+Finished, because...
+Error smaller than 1 ( 7.5266E-04 ).
+
+Accumulated times:
+Assembly time:        0.21 s
+Solve time:      0.17 s
+Total time:      0.39 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00      -5.003E-17         0.000E+00       -5.003E-17
+ gate         1.465E+00      -1.189E-35         1.189E-35        0.000E+00
+ source       0.000E+00       7.751E-17         0.000E+00        7.751E-17
+
+Computing step from t=0.976769 to t=1 (Stepsize: 0.0232311) :
+Extrapolating values for t = 1 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      5.10e+07                                                      0.05
+    1      1.68e+05   1.00e+00   9.14e-04   4.64e+02    0         1      0.17
+    2      1.57e+00   1.00e+00   1.57e-06   6.34e-01    0         1      0.29
+Finished, because...
+Error smaller than 1 ( 6.3367E-01 ).
+
+Accumulated times:
+Assembly time:        0.17 s
+Solve time:      0.11 s
+Total time:      0.29 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        0.000E+00       5.270E-17         0.000E+00        5.270E-17
+ gate         1.500E+00       1.434E-31        -1.434E-31        0.000E+00
+ source       0.000E+00      -1.733E-17         0.000E+00       -1.733E-17
+
+
+Finished, because...
+Curve trace finished.
+
+
+===============================
+Starting solve of next problem:
+Quasistationary ( Digits : 6, Max. #iterations : 15, 
+      Initial step in t : 0.01, 
+      Minimum step in t : 1.0000e-05, Maximum step in t : 0.05, 
+      Increment : 1.3, Decrement : 2, 
+      Goal values :
+        Contact drain : 0.4V
+    )
+  {
+    Coupled ( Digits : 6, Max. #iterations : 15, 
+        Solver : Super,
+        #undamped iterations : 8 
+        )
+        { Poisson Electron Hole } 
+  }
+===============================
+
+Computing step from t=0.0000e+00 to t=0.01 (Stepsize: 0.01) :
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.02e+12                                                      0.05
+    1      1.24e+05   1.00e+00   5.72e-02   1.79e+04    0         1      0.18
+    2      1.70e+01   1.00e+00   5.82e-04   3.91e+02    0         1      0.31
+    3      1.31e-03   1.00e+00   5.18e-07   3.19e-01    0         1      0.44
+Finished, because...
+Error smaller than 1 ( 3.1877E-01 ).
+
+Accumulated times:
+Assembly time:        0.27 s
+Solve time:      0.16 s
+Total time:      0.44 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        4.000E-03       5.736E-06         0.000E+00        5.736E-06
+ gate         1.500E+00      -4.213E-36         4.213E-36        0.000E+00
+ source       0.000E+00      -5.736E-06         0.000E+00       -5.736E-06
+
+Computing step from t=0.01 to t=0.0224667 (Stepsize: 0.0124667) :
+Extrapolating values for t = 0.0224667 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      3.24e+05                                                      0.06
+    1      1.90e+01   1.00e+00   2.01e-03   9.28e+02    0         1      0.18
+    2      1.28e-03   1.00e+00   4.02e-06   2.34e+00    0         1      0.30
+    3      1.23e-03   1.00e+00   1.16e-08   4.23e-03    0         1      0.42
+Finished, because...
+Error smaller than 1 ( 4.2294E-03 ).
+
+Accumulated times:
+Assembly time:        0.25 s
+Solve time:      0.16 s
+Total time:      0.42 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        8.987E-03       1.279E-05         0.000E+00        1.279E-05
+ gate         1.500E+00      -1.221E-35         1.221E-35        0.000E+00
+ source       0.000E+00      -1.279E-05         0.000E+00       -1.279E-05
+
+Computing step from t=0.0224667 to t=0.0380084 (Stepsize: 0.0155418) :
+Extrapolating values for t = 0.0380084 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      5.04e+05                                                      0.05
+    1      5.03e+01   1.00e+00   3.28e-03   1.55e+03    0         1      0.17
+    2      1.01e-03   1.00e+00   5.05e-06   3.47e+00    0         1      0.30
+    3      1.49e-03   1.00e+00   9.33e-09   3.40e-03    0         1      0.42
+Finished, because...
+Error smaller than 1 ( 3.4036E-03 ).
+
+Accumulated times:
+Assembly time:        0.26 s
+Solve time:      0.16 s
+Total time:      0.42 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        1.520E-02       2.142E-05         0.000E+00        2.142E-05
+ gate         1.500E+00      -1.315E-35         1.315E-35        0.000E+00
+ source       0.000E+00      -2.142E-05         0.000E+00       -2.142E-05
+
+Computing step from t=0.0380084 to t=0.0573839 (Stepsize: 0.0193754) :
+Extrapolating values for t = 0.0573839 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      7.85e+05                                                      0.08
+    1      1.30e+02   1.00e+00   5.33e-03   2.62e+03    0         1      0.20
+    2      4.14e-03   1.00e+00   1.20e-05   9.13e+00    0         1      0.32
+    3      1.30e-03   1.00e+00   6.71e-08   2.46e-02    0         1      0.45
+Finished, because...
+Error smaller than 1 ( 2.4571E-02 ).
+
+Accumulated times:
+Assembly time:        0.28 s
+Solve time:      0.17 s
+Total time:      0.45 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        2.295E-02       3.191E-05         0.000E+00        3.191E-05
+ gate         1.500E+00      -1.295E-35         1.295E-35        0.000E+00
+ source       0.000E+00      -3.191E-05         0.000E+00       -3.191E-05
+
+Computing step from t=0.0573839 to t=0.0815385 (Stepsize: 0.0241547) :
+Extrapolating values for t = 0.0815385 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.22e+06                                                      0.06
+    1      3.30e+02   1.00e+00   8.59e-03   4.41e+03    0         1      0.18
+    2      2.70e-02   1.00e+00   8.20e-05   2.82e+01    0         1      0.30
+    3      2.57e-03   1.00e+00   1.53e-07   5.55e-02    0         1      0.42
+Finished, because...
+Error smaller than 1 ( 5.5497E-02 ).
+
+Accumulated times:
+Assembly time:        0.24 s
+Solve time:      0.17 s
+Total time:      0.42 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        3.262E-02       4.459E-05         0.000E+00        4.459E-05
+ gate         1.500E+00      -8.374E-36         8.374E-36        0.000E+00
+ source       0.000E+00      -4.459E-05         0.000E+00       -4.459E-05
+
+Computing step from t=0.0815385 to t=0.111651 (Stepsize: 0.0301128) :
+Extrapolating values for t = 0.111651 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.91e+06                                                      0.05
+    1      8.36e+02   1.00e+00   1.32e-02   7.18e+03    0         1      0.18
+    2      3.05e-01   1.00e+00   2.33e-04   9.70e+01    0         1      0.30
+    3      2.34e-03   1.00e+00   4.81e-07   2.02e-01    0         1      0.42
+Finished, because...
+Error smaller than 1 ( 2.0218E-01 ).
+
+Accumulated times:
+Assembly time:        0.24 s
+Solve time:      0.16 s
+Total time:      0.42 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        4.466E-02       5.977E-05         0.000E+00        5.977E-05
+ gate         1.500E+00      -6.871E-36         6.871E-36        0.000E+00
+ source       0.000E+00      -5.977E-05         0.000E+00       -5.977E-05
+
+Computing step from t=0.111651 to t=0.149192 (Stepsize: 0.0375407) :
+Extrapolating values for t = 0.149192 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      2.98e+06                                                      0.05
+    1      2.11e+03   1.00e+00   1.84e-02   1.08e+04    0         1      0.17
+    2      3.73e+00   1.00e+00   3.71e-04   2.90e+02    0         1      0.29
+    3      4.73e-03   1.00e+00   1.55e-06   1.39e+00    0         1      0.42
+    4      4.73e-03   1.00e+00   2.33e-09   8.54e-04    0         1      0.54
+Finished, because...
+Error smaller than 1 ( 8.5434E-04 ).
+
+Accumulated times:
+Assembly time:        0.31 s
+Solve time:      0.23 s
+Total time:      0.54 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        5.968E-02       7.773E-05         0.000E+00        7.773E-05
+ gate         1.500E+00      -5.709E-36         5.709E-36        0.000E+00
+ source       0.000E+00      -7.773E-05         0.000E+00       -7.773E-05
+
+Computing step from t=0.149192 to t=0.194992 (Stepsize: 0.0457996) :
+Extrapolating values for t = 0.194992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      4.51e+06                                                      0.05
+    1      4.98e+03   1.00e+00   2.20e-02   1.41e+04    0         1      0.18
+    2      2.93e+01   1.00e+00   7.87e-04   7.61e+02    0         1      0.30
+    3      1.04e-02   1.00e+00   8.24e-06   7.93e+00    0         1      0.43
+    4      5.77e-03   1.00e+00   8.91e-09   3.66e-03    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 3.6587E-03 ).
+
+Accumulated times:
+Assembly time:        0.32 s
+Solve time:      0.22 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        7.800E-02       9.824E-05         0.000E+00        9.824E-05
+ gate         1.500E+00      -7.028E-36         7.028E-36        0.000E+00
+ source       0.000E+00      -9.824E-05         0.000E+00       -9.824E-05
+
+Computing step from t=0.194992 to t=0.244992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.244992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      5.71e+06                                                      0.05
+    1      8.24e+03   1.00e+00   2.23e-02   1.49e+04    0         1      0.17
+    2      1.61e+02   1.00e+00   1.18e-03   1.14e+03    0         1      0.30
+    3      2.72e-01   1.00e+00   1.99e-05   1.95e+01    0         1      0.42
+    4      4.36e-03   1.00e+00   1.39e-08   1.39e-02    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 1.3875E-02 ).
+
+Accumulated times:
+Assembly time:        0.33 s
+Solve time:      0.22 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        9.800E-02       1.189E-04         0.000E+00        1.189E-04
+ gate         1.500E+00      -7.551E-36         7.551E-36        0.000E+00
+ source       0.000E+00      -1.189E-04         0.000E+00       -1.189E-04
+
+Computing step from t=0.244992 to t=0.294992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.294992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.05e+06                                                      0.06
+    1      9.52e+03   1.00e+00   2.18e-02   1.39e+04    0         1      0.18
+    2      1.87e+02   1.00e+00   1.26e-03   1.21e+03    0         1      0.31
+    3      4.75e-01   1.00e+00   2.59e-05   2.56e+01    0         1      0.43
+    4      7.14e-03   1.00e+00   2.53e-08   2.46e-02    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 2.4561E-02 ).
+
+Accumulated times:
+Assembly time:        0.32 s
+Solve time:      0.22 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        1.180E-01       1.380E-04         0.000E+00        1.380E-04
+ gate         1.500E+00      -9.397E-36         9.397E-36        0.000E+00
+ source       0.000E+00      -1.380E-04         0.000E+00       -1.380E-04
+
+Computing step from t=0.294992 to t=0.344992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.344992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.15e+06                                                      0.05
+    1      1.02e+04   1.00e+00   2.22e-02   1.28e+04    0         1      0.17
+    2      2.06e+02   1.00e+00   1.25e-03   1.18e+03    0         1      0.29
+    3      4.62e-01   1.00e+00   2.59e-05   2.57e+01    0         1      0.41
+    4      7.26e-03   1.00e+00   2.00e-08   1.83e-02    0         1      0.54
+Finished, because...
+Error smaller than 1 ( 1.8341E-02 ).
+
+Accumulated times:
+Assembly time:        0.30 s
+Solve time:      0.23 s
+Total time:      0.54 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        1.380E-01       1.554E-04         0.000E+00        1.554E-04
+ gate         1.500E+00      -6.995E-36         6.995E-36        0.000E+00
+ source       0.000E+00      -1.554E-04         0.000E+00       -1.554E-04
+
+Computing step from t=0.344992 to t=0.394992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.394992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.24e+06                                                      0.05
+    1      1.08e+04   1.00e+00   2.24e-02   1.22e+04    0         1      0.18
+    2      3.94e+02   1.00e+00   1.29e-03   1.19e+03    0         1      0.30
+    3      4.26e-01   1.00e+00   2.66e-05   2.64e+01    0         1      0.42
+    4      9.42e-03   1.00e+00   2.30e-08   2.30e-02    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 2.2962E-02 ).
+
+Accumulated times:
+Assembly time:        0.33 s
+Solve time:      0.21 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        1.580E-01       1.714E-04         0.000E+00        1.714E-04
+ gate         1.500E+00      -7.532E-36         7.532E-36        0.000E+00
+ source       0.000E+00      -1.714E-04         0.000E+00       -1.714E-04
+
+Computing step from t=0.394992 to t=0.444992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.444992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.33e+06                                                      0.06
+    1      1.16e+04   1.00e+00   2.17e-02   1.19e+04    0         1      0.18
+    2      4.46e+02   1.00e+00   1.29e-03   1.14e+03    0         1      0.31
+    3      1.03e+00   1.00e+00   2.38e-05   2.36e+01    0         1      0.43
+    4      1.07e-02   1.00e+00   1.98e-08   1.98e-02    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 1.9762E-02 ).
+
+Accumulated times:
+Assembly time:        0.32 s
+Solve time:      0.22 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        1.780E-01       1.861E-04         0.000E+00        1.861E-04
+ gate         1.500E+00      -7.369E-36         7.369E-36        0.000E+00
+ source       0.000E+00      -1.861E-04         0.000E+00       -1.861E-04
+
+Computing step from t=0.444992 to t=0.494992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.494992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.41e+06                                                      0.05
+    1      1.48e+04   1.00e+00   2.05e-02   1.12e+04    0         1      0.18
+    2      3.70e+02   1.00e+00   1.29e-03   1.05e+03    0         1      0.30
+    3      7.65e-01   1.00e+00   2.14e-05   2.06e+01    0         1      0.43
+    4      1.09e-02   1.00e+00   1.54e-08   1.53e-02    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 1.5311E-02 ).
+
+Accumulated times:
+Assembly time:        0.32 s
+Solve time:      0.22 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        1.980E-01       1.995E-04         0.000E+00        1.995E-04
+ gate         1.500E+00      -4.489E-36         4.489E-36        0.000E+00
+ source       0.000E+00      -1.995E-04         0.000E+00       -1.995E-04
+
+Computing step from t=0.494992 to t=0.544992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.544992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.50e+06                                                      0.05
+    1      1.34e+04   1.00e+00   1.95e-02   1.05e+04    0         1      0.18
+    2      3.59e+02   1.00e+00   1.33e-03   9.59e+02    0         1      0.31
+    3      5.17e-01   1.00e+00   1.98e-05   1.68e+01    0         1      0.46
+    4      1.73e-02   1.00e+00   1.07e-08   9.28e-03    0         1      0.58
+Finished, because...
+Error smaller than 1 ( 9.2809E-03 ).
+
+Accumulated times:
+Assembly time:        0.35 s
+Solve time:      0.22 s
+Total time:      0.58 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        2.180E-01       2.118E-04         0.000E+00        2.118E-04
+ gate         1.500E+00      -9.765E-36         9.765E-36        0.000E+00
+ source       0.000E+00      -2.118E-04         0.000E+00       -2.118E-04
+
+Computing step from t=0.544992 to t=0.594992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.594992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.57e+06                                                      0.06
+    1      1.56e+04   1.00e+00   1.86e-02   9.75e+03    0         1      0.18
+    2      4.28e+02   1.00e+00   1.31e-03   8.51e+02    0         1      0.31
+    3      2.64e-01   1.00e+00   1.94e-05   1.44e+01    0         1      0.43
+    4      1.52e-02   1.00e+00   8.79e-09   6.86e-03    0         1      0.56
+Finished, because...
+Error smaller than 1 ( 6.8635E-03 ).
+
+Accumulated times:
+Assembly time:        0.33 s
+Solve time:      0.23 s
+Total time:      0.56 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        2.380E-01       2.232E-04         0.000E+00        2.232E-04
+ gate         1.500E+00      -6.892E-36         6.892E-36        0.000E+00
+ source       0.000E+00      -2.232E-04         0.000E+00       -2.232E-04
+
+Computing step from t=0.594992 to t=0.644992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.644992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.64e+06                                                      0.06
+    1      1.58e+04   1.00e+00   1.75e-02   8.95e+03    0         1      0.18
+    2      3.44e+02   1.00e+00   1.26e-03   7.53e+02    0         1      0.30
+    3      1.98e-01   1.00e+00   1.78e-05   1.19e+01    0         1      0.43
+    4      1.83e-02   1.00e+00   6.80e-09   5.41e-03    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 5.4063E-03 ).
+
+Accumulated times:
+Assembly time:        0.31 s
+Solve time:      0.22 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        2.580E-01       2.337E-04         0.000E+00        2.337E-04
+ gate         1.500E+00      -7.028E-36         7.028E-36        0.000E+00
+ source       0.000E+00      -2.337E-04         0.000E+00       -2.337E-04
+
+Computing step from t=0.644992 to t=0.694992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.694992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.71e+06                                                      0.05
+    1      1.74e+04   1.00e+00   1.63e-02   8.08e+03    0         1      0.17
+    2      2.84e+02   1.00e+00   1.20e-03   6.52e+02    0         1      0.30
+    3      1.21e-01   1.00e+00   1.59e-05   8.89e+00    0         1      0.42
+    4      1.73e-02   1.00e+00   5.81e-09   3.80e-03    0         1      0.54
+Finished, because...
+Error smaller than 1 ( 3.8045E-03 ).
+
+Accumulated times:
+Assembly time:        0.31 s
+Solve time:      0.23 s
+Total time:      0.54 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        2.780E-01       2.435E-04         0.000E+00        2.435E-04
+ gate         1.500E+00      -5.445E-36         5.445E-36        0.000E+00
+ source       0.000E+00      -2.435E-04         0.000E+00       -2.435E-04
+
+Computing step from t=0.694992 to t=0.744992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.744992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.77e+06                                                      0.05
+    1      2.06e+04   1.00e+00   1.58e-02   7.33e+03    0         1      0.18
+    2      3.53e+02   1.00e+00   1.18e-03   5.96e+02    0         1      0.30
+    3      1.29e-01   1.00e+00   1.56e-05   7.79e+00    0         1      0.43
+    4      2.22e-02   1.00e+00   6.00e-09   2.19e-03    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 2.1936E-03 ).
+
+Accumulated times:
+Assembly time:        0.33 s
+Solve time:      0.22 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        2.980E-01       2.526E-04         0.000E+00        2.526E-04
+ gate         1.500E+00      -8.978E-36         8.978E-36        0.000E+00
+ source       0.000E+00      -2.526E-04         0.000E+00       -2.526E-04
+
+Computing step from t=0.744992 to t=0.794992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.794992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.83e+06                                                      0.05
+    1      2.10e+04   1.00e+00   1.55e-02   6.76e+03    0         1      0.18
+    2      3.30e+02   1.00e+00   1.21e-03   5.61e+02    0         1      0.30
+    3      1.16e-01   1.00e+00   1.79e-05   8.22e+00    0         1      0.42
+    4      2.33e-02   1.00e+00   6.75e-09   2.40e-03    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 2.4014E-03 ).
+
+Accumulated times:
+Assembly time:        0.32 s
+Solve time:      0.22 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        3.180E-01       2.613E-04         0.000E+00        2.613E-04
+ gate         1.500E+00      -8.533E-36         8.533E-36        0.000E+00
+ source       0.000E+00      -2.613E-04         0.000E+00       -2.613E-04
+
+Computing step from t=0.794992 to t=0.844992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.844992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.88e+06                                                      0.06
+    1      2.36e+04   1.00e+00   1.57e-02   6.32e+03    0         1      0.18
+    2      3.00e+02   1.00e+00   1.23e-03   4.83e+02    0         1      0.31
+    3      1.95e-01   1.00e+00   1.87e-05   6.11e+00    0         1      0.43
+    4      1.82e-02   1.00e+00   9.51e-09   2.20e-03    0         1      0.56
+Finished, because...
+Error smaller than 1 ( 2.2016E-03 ).
+
+Accumulated times:
+Assembly time:        0.31 s
+Solve time:      0.23 s
+Total time:      0.56 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        3.380E-01       2.694E-04         0.000E+00        2.694E-04
+ gate         1.500E+00      -6.283E-36         6.283E-36        0.000E+00
+ source       0.000E+00      -2.694E-04         0.000E+00       -2.694E-04
+
+Computing step from t=0.844992 to t=0.894992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.894992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.93e+06                                                      0.06
+    1      2.56e+04   1.00e+00   1.57e-02   5.76e+03    0         1      0.19
+    2      2.93e+02   1.00e+00   1.22e-03   4.21e+02    0         1      0.30
+    3      4.75e-02   1.00e+00   2.12e-05   4.16e+00    0         1      0.43
+    4      2.00e-02   1.00e+00   1.51e-08   7.77e-04    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 7.7692E-04 ).
+
+Accumulated times:
+Assembly time:        0.33 s
+Solve time:      0.22 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        3.580E-01       2.773E-04         0.000E+00        2.773E-04
+ gate         1.500E+00      -4.151E-36         4.151E-36        0.000E+00
+ source       0.000E+00      -2.773E-04         0.000E+00       -2.773E-04
+
+Computing step from t=0.894992 to t=0.944992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.944992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.99e+06                                                      0.05
+    1      2.62e+04   1.00e+00   1.54e-02   5.34e+03    0         1      0.18
+    2      3.44e+02   1.00e+00   1.19e-03   3.75e+02    0         1      0.30
+    3      1.23e-01   1.00e+00   2.06e-05   3.57e+00    0         1      0.42
+    4      1.69e-02   1.00e+00   1.31e-08   7.78e-04    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 7.7766E-04 ).
+
+Accumulated times:
+Assembly time:        0.31 s
+Solve time:      0.23 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        3.780E-01       2.848E-04         0.000E+00        2.848E-04
+ gate         1.500E+00      -6.451E-36         6.451E-36        0.000E+00
+ source       0.000E+00      -2.848E-04         0.000E+00       -2.848E-04
+
+Computing step from t=0.944992 to t=0.994992 (Stepsize: 0.05) :
+Extrapolating values for t = 0.994992 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      7.04e+06                                                      0.05
+    1      2.85e+04   1.00e+00   1.43e-02   4.91e+03    0         1      0.18
+    2      2.92e+02   1.00e+00   1.13e-03   3.42e+02    0         1      0.30
+    3      5.60e-02   1.00e+00   2.39e-05   2.99e+00    0         1      0.43
+    4      1.61e-02   1.00e+00   2.31e-08   4.54e-04    0         1      0.55
+Finished, because...
+Error smaller than 1 ( 4.5438E-04 ).
+
+Accumulated times:
+Assembly time:        0.33 s
+Solve time:      0.22 s
+Total time:      0.55 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        3.980E-01       2.922E-04         0.000E+00        2.922E-04
+ gate         1.500E+00      -4.719E-36         4.719E-36        0.000E+00
+ source       0.000E+00      -2.922E-04         0.000E+00       -2.922E-04
+
+Computing step from t=0.994992 to t=1 (Stepsize: 5.0083e-03) :
+Extrapolating values for t = 1 ... done.
+Computing Coupled( 1 poisson-equation(s) , 1 current-contact-equation(s) , 
+                   1 electron-equation(s) , 1 hole-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      4.01e+05                                                      0.05
+    1      1.05e+02   1.00e+00   8.16e-04   2.87e+02    0         1      0.17
+    2      2.16e-02   1.00e+00   5.21e-06   1.38e+00    0         1      0.30
+    3      2.16e-02   1.00e+00   6.63e-10   9.41e-05    0         1      0.42
+Finished, because...
+Error smaller than 1 ( 9.4121E-05 ).
+
+Accumulated times:
+Assembly time:        0.26 s
+Solve time:      0.15 s
+Total time:      0.42 s
+
+contact        voltage     electron current    hole current  conduction current
+ drain        4.000E-01       2.929E-04         0.000E+00        2.929E-04
+ gate         1.500E+00      -5.294E-36         5.294E-36        0.000E+00
+ source       0.000E+00      -2.929E-04         0.000E+00       -2.929E-04
+
+
+Finished, because...
+Curve trace finished.
+
+Writing plot 'n17_des.tdr' (TDR format) ... done.
+
+Mon Sep  7 20:03:38 2026: checked in 1 sparallel license(s)
+Mon Sep  7 20:03:38 2026: checked in 1 sdevice-parallel license(s)
+Mon Sep  7 20:03:38 2026: checked in 1 sdevice license(s)
+
+******************************************************************************
+Sentaurus Device peak memory usage: 322 megabytes
+Sentaurus Device simulation times:
+  wallclock: 17.78 s
+  total cpu: 25.71 s
+Sentaurus Device simulation finished (Date: Mon Sep  7 20:03:38 2026  (IST)).
+********************************* Good Bye ! *********************************
